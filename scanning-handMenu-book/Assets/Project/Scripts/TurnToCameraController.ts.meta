@@ -1,0 +1,70 @@
+- !<AssetImportMetadata/a46e4073-38a8-4479-9e6f-f9aa9f3ccd34>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> c91acae9-3e6c-4bbd-a4ee-11ad33a739d8
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> c91acae9-3e6c-4bbd-a4ee-11ad33a739d8
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> b5140798-261a-4830-8759-cf252683515c
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/b5140798-261a-4830-8759-cf252683515c>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: a66ded59-eb94-4476-a673-c8342b12399e
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    deadZone: false
+    faceForward: false
+    manipulation: false
+    maxTurnRate: false
+    resumeDelay: false
+    target: false
+    turnSpeed: false
+    turnToCamera: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - target: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      turnToCamera: true
+      faceForward: !<Vec3> {x: 0.000000, y: 0.000000, z: 1.000000}
+      deadZone: !<float> 20.000000
+      turnSpeed: !<float> 2.000000
+      maxTurnRate: !<float> 120.000000
+      manipulation: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      resumeDelay: !<float> 1.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input SceneObject target {"hint":"The viewer: Camera Object"}'
+    - '// @input bool turnToCamera = true {"hint":"Off = the character keeps its rotation"}'
+    - '// @input vec3 faceForward = {0,0,1} {"hint":"Direction the face looks in rest pose, in the local space of this object. +Z for this model"}'
+    - '// @input float deadZone = 20 {"hint":"The body starts turning when the viewer is further off to the side than this, degrees. 0 = always follow", "widget":"slider", "min":0, "max":90, "step":1}'
+    - '// @input float turnSpeed = 2 {"hint":"How quickly the body turns. Lower = slower, softer", "widget":"slider", "min":0.5, "max":10, "step":0.1}'
+    - '// @input float maxTurnRate = 120 {"hint":"Fastest turn, degrees per second", "widget":"slider", "min":10, "max":360, "step":5}'
+    - '// @ui {"widget":"group_start", "label":"While held"}'
+    - '// @input AssignableType_1 manipulation {"hint":"InteractableManipulation of the character. Empty = always turn"}'
+    - '// @input float resumeDelay = 1 {"hint":"Seconds to wait after release before turning back to the viewer", "widget":"slider", "min":0, "max":5, "step":0.1}'
+    - '// @ui {"widget":"group_end"}'

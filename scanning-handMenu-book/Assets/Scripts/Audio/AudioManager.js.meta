@@ -1,0 +1,50 @@
+- !<AssetImportMetadata/4f29c886-02ea-4060-9c5f-b740401f15aa>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 30b12510-8213-4fdb-8ddf-d829e7c07b29
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 30b12510-8213-4fdb-8ddf-d829e7c07b29
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> a0ab26a2-6f3a-48e8-8323-fb5c1ce8a7b8
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/a0ab26a2-6f3a-48e8-8323-fb5c1ce8a7b8>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 4ef365f4-05f4-4332-ab3f-fc3c24e45d24
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    musicPlayer: false
+    speechPlayer: false
+    speechTracks: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - musicPlayer: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
+      speechPlayer: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
+      speechTracks: !<reference.AudioTrackAsset[]>
+        []
+  ScriptTypes:
+    -
+      {}

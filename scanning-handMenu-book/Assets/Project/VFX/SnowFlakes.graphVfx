@@ -1,0 +1,897 @@
+SchemaVersion: 1
+Nodes:
+  ChildNodes:
+    Node0:
+      DependencyIndex: 0
+      LevelID: 11
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        ParticleCount:
+          Variable: 400
+        ParticleOut:
+          ClassType2: PARTICLE
+          IOType: 1
+      PositionX: -150
+      PositionY: -340
+      TemplateID: nodes_particle_emit_begin
+      Title1: Emit Particle
+      Title2: "Count: 400"
+    Node1:
+      DependencyIndex: 1
+      LevelID: 13
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Frequency:
+          ItemIndex: 0
+          ItemList: "Per Second : Per Frame"
+        ParticleIn:
+          ClassType2: PARTICLE
+          Connection0:
+            NodeLevelID: 11
+            PortID: ParticleOut
+        ParticleOut:
+          ClassType2: PARTICLE
+          IOType: 1
+        SpawnRate:
+          Connection0:
+            NodeLevelID: 114
+            PortID: Output
+          Variable: 24.0
+      PositionX: -140
+      PositionY: -285
+      TemplateID: node_main_particle_spawn_continuous
+      Title1: Spawn Continuous
+    Node10:
+      DependencyIndex: 10
+      LevelID: 0
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Advanced:
+          Variable: false
+        CustomForward:
+          Variable: [0.0, 0.0, 1.0]
+        CustomUpAxis:
+          Variable: [0.0, 0.0, 0.0]
+        DynamicEnable:
+          Variable: false
+        EnableRotation:
+          Variable: false
+        Enabled:
+          Variable: 1.0
+        ForwardAxis:
+          ItemIndex: 0
+          ItemList: "Camera Plane : Camera Position : Custom"
+        FreezeAxis:
+          ItemIndex: 0
+          ItemList: "None : X : Y : Z"
+        LookAtPosition:
+          Variable: [0.0, 0.0, 0.0]
+        MeshOrientation:
+          ItemIndex: 1
+          ItemList: "X : Y : Z : -X : -Y : -Z"
+        OrientInfo:
+          String: Camera Plane / Camera Up
+        ParticleIn:
+          ClassType2: PARTICLE
+          Connection0:
+            NodeLevelID: 39
+            PortID: ParticleOut
+        ParticleOut:
+          ClassType2: PARTICLE
+          IOType: 1
+        Presets:
+          ItemIndex: 0
+          ItemList: "Billboard ( Camera Up ) : Billboard ( World Up ) : Look at ( Position Forward ) : Velocity"
+        QuadOrientation:
+          ItemIndex: 1
+          ItemList: "X : Y : -X : -Y"
+        RotationAngle:
+          Variable: 0.0
+        RotationAngleMesh:
+          Variable: [0.0, 0.0, 0.0]
+        UpAxis:
+          ItemIndex: 0
+          ItemList: "Camera Up : World Up : Particle Up : Custom"
+      PositionX: -140
+      PositionY: 1415
+      TemplateID: node_main_particle_orient
+      Title1: Particle Orient ( Quad )
+      Title2: Billboard ( Camera Up )
+    Node10CheckEnabled: true
+    Node10CheckExists: true
+    Node11:
+      DependencyIndex: 11
+      LevelID: 16
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        DepthMap:
+          Variable: false
+        ExtraOutputs:
+          Variable: false
+        Group:
+          String: ""
+        PixelSize:
+          IOType: 1
+          Variable: [0.0, 0.0]
+        ScriptName:
+          String: baseTex
+        SortIndex:
+          Variable: 0
+        Texture:
+          ClassType2: TEXTURE_OBJECT_2D
+          IOType: 1
+        TextureSize:
+          IOType: 1
+          Variable: [0.0, 0.0]
+        Title:
+          String: Base Tex
+        Tooltip:
+          String: ""
+      PositionX: -500
+      PositionY: 1450
+      TemplateID: nodes_inputs_parameters_texture2d_object
+      TemplateVersionMinor: 1
+      Title1: Texture 2D Object Parameter
+      Title2: Base Tex
+    Node12:
+      DependencyIndex: 12
+      LevelID: 102
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        BaseTex:
+          ClassType2: TEXTURE_OBJECT_2D
+          Connection0:
+            NodeLevelID: 16
+            PortID: Texture
+        Code:
+          ClassType1: TEXT
+          String: |
+            input_texture_2d BaseTex;
+            
+            // ===== Settings (Output) ==================================================
+            const float ATLAS_COLS     = 2.0;  // snowflakes per row in BaseTex
+            const float ATLAS_ROWS     = 2.0;  // rows in BaseTex
+            const float VARIANTS       = 4.0;  // how many atlas cells to use (1..COLS*ROWS)
+            const float SPIN_MAX       = 0.7;  // fastest spin, rad/s
+            const float SPIN_MIN_RATIO = 0.3;  // slowest spin as a fraction of SPIN_MAX
+            const float ALPHA_KEEP     = 0.60; // 0 = pure glow (additive), 1 = solid flakes
+            // ==========================================================================
+            
+            float hash(float n) { return fract(sin(n) * 43758.5453); }
+            
+            void main()
+            {
+            	// Each particle picks one atlas cell and spins it.
+            	float id = float(system.getParticleIndex());
+            	float variant = floor(hash(id * 12.9898) * VARIANTS);
+            	float h = hash(id * 78.233 + 1.7);
+            	float dir = h > 0.5 ? 1.0 : -1.0;
+            	float speed = SPIN_MAX * mix(SPIN_MIN_RATIO, 1.0, fract(h * 7.0));
+            	float ang = h * 6.2831853 + system.getTimeElapsed() * speed * dir;
+            
+            	vec2 uv = system.getSurfaceUVCoord0() - 0.5;
+            	float cs = cos(ang);
+            	float sn = sin(ang);
+            	uv = vec2(cs * uv.x - sn * uv.y, sn * uv.x + cs * uv.y);
+            	float inside = 1.0 - step(0.5, length(uv)); // never sample a neighbour cell
+            	uv += 0.5;
+            
+            	vec2 cell = vec2(mod(variant, ATLAS_COLS), floor(variant / ATLAS_COLS));
+            	vec4 tex = BaseTex.sample((uv + cell) / vec2(ATLAS_COLS, ATLAS_ROWS));
+            	vec4 c = system.getParticleColor();
+            	float a = tex.a * c.a * inside;
+            	system.setPixelColor0(vec4(c.rgb * tex.rgb * a, a * ALPHA_KEEP));
+            }
+
+        CustomCodeNodeAsset:
+          ClassType1: REFUID
+          String: ""
+        Description:
+          ClassType1: TEXT
+          String: ""
+        Examples:
+          ItemIndex: 0
+          ItemList: "Custom : System Built-In Values/Functions"
+        ID:
+          Variable: 102
+        Locked:
+          Variable: false
+        ParticleIn:
+          ClassType2: PARTICLE
+          Connection0:
+            NodeLevelID: 0
+            PortID: ParticleOut
+        ParticleOut:
+          ClassType2: PARTICLE
+          IOType: 1
+        Stage:
+          ItemIndex: 1
+          ItemList: "Vertex : Pixel"
+        Title:
+          String: Set Color Pixel
+        UseExternalFile:
+          Variable: false
+        ngs_Height:
+          Variable: 400
+        ngs_Version:
+          String: 0.1.0
+      PositionX: -140
+      PositionY: 1468
+      TemplateID: node_util_custom_container_output_pixel
+      TemplateVersionMinor: 1
+      Title1: Set Color Pixel
+    Node12CheckEnabled: true
+    Node12CheckExists: true
+    Node13:
+      DependencyIndex: 13
+      LevelID: 40
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Particle:
+          ClassType2: PARTICLE
+          Connection0:
+            NodeLevelID: 102
+            PortID: ParticleOut
+      PositionX: -147
+      PositionY: 1496
+      TemplateID: nodes_particle_output_end
+      Title1: Particle ( Output End )
+    Node13CheckValue: false
+    Node1CheckEnabled: true
+    Node1CheckExists: true
+    Node2:
+      DependencyIndex: 2
+      LevelID: 12
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        ParticleIn:
+          ClassType2: PARTICLE
+          Connection0:
+            NodeLevelID: 13
+            PortID: ParticleOut
+        ParticleOut:
+          ClassType2: PARTICLE
+          IOType: 1
+      PositionX: -140
+      PositionY: -226
+      TemplateID: nodes_particle_emit_end
+      Title1: Particle ( Emit End )
+    Node3:
+      DependencyIndex: 3
+      LevelID: 61
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Burst:
+          Variable: 1.0
+        Custom Value:
+          Variable: 0.03333330154418945
+        Delay:
+          Variable: 0.0
+        Fixed Delta Time:
+          ItemIndex: 1
+          ItemList: "1/15 : 1/30 : 1/60 : 1/120 : Custom"
+        LifeSpan:
+          ItemIndex: 1
+          ItemList: "Live Forever : Max Life"
+        MaxLife:
+          Variable: 60.0
+        Maxparticles:
+          Variable: 400
+        Particle:
+          ClassType2: PARTICLE
+          IOType: 1
+        ParticleIn:
+          ClassType2: PARTICLE
+          Connection0:
+            NodeLevelID: 12
+            PortID: ParticleOut
+        PauseWhenNotVisible:
+          Variable: false
+        Play Rate:
+          Variable: 1.0
+        PositionMax:
+          Variable: [1000.0, 1000.0, 1000.0]
+        PositionMaxScalar:
+          Variable: 1000.0
+        PositionMin:
+          Variable: [-1000.0, -1000.0, -1000.0]
+        PositionMinScalar:
+          Variable: -1000.0
+        PositionPerAxis:
+          Variable: false
+        SizeInheritsParentScale:
+          Variable: false
+        Space:
+          ItemIndex: 1
+          ItemList: "World : Local"
+        SpawnAmount:
+          Variable: 400
+        SpawnMode:
+          ItemIndex: 0
+          ItemList: "Continuous : Burst : Once"
+        SpawnRate:
+          Variable: 24.0
+        Use Fixed Delta Time:
+          Variable: false
+        Warmup:
+          Variable: true
+        WarmupDt:
+          String: "0.0333333"
+        WarmupFPS:
+          Variable: 30.0
+        WarmupSteps:
+          Variable: 480
+        WarmupTime:
+          Variable: 16.0
+        _ScaleInit:
+          Variable: true
+      PositionX: -150
+      PositionY: 0
+      TemplateID: nodes_particle_spawn_begin
+      TemplateVersionMinor: 1
+      Title1: Initialize Particle
+    Node4:
+      DependencyIndex: 4
+      LevelID: 100
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Area:
+          Connection0:
+            NodeLevelID: 110
+            PortID: Output
+          Variable: 0.0
+        Code:
+          ClassType1: TEXT
+          String: |
+            // ===== Settings (Initialize) ==============================================
+            // The snow volume is centred on the object's pivot: flakes fall from +HEIGHT/2 to -HEIGHT/2.
+            // Area and Height grow with the object's Scale (Area with X/Z, Height with Y).
+            // Flake size is in world cm and does NOT change with Scale.
+            // Area, Height, SizeMin, SizeMax are graph parameters (VFX asset inspector).
+            input_float Area;     // width and depth of the snowfall area at Scale 1, cm
+            input_float Height;   // height of the snow volume at Scale 1, cm
+            input_float SizeMin;  // flake size, world cm
+            input_float SizeMax;  // world cm
+            const float TOP_SPREAD     = 20.0; // random extra height at birth, world cm
+            const float SIZE_BIAS      = 2.0;  // 1 = sizes spread evenly; higher = mostly small, few large
+            const float LIFE           = 60.0; // s, safety limit only (flakes die at the floor); keep <= Max Particle Life on the Initialize container
+            const vec3  COLOR          = vec3(1.0, 1.0, 1.0); // tint, multiplied with the texture
+            // Fall speed and sway are set every frame in Update.
+            // ==========================================================================
+            
+            void main()
+            {
+            	mat4 w = system.getMatrixWorld();
+            	float sy = max(length(w[1].xyz), 0.0001); // object's Scale Y
+            
+            	vec4 r = system.getParticleRandomVec4(true, true, true, 0.0);
+            	vec4 r2 = system.getParticleRandomVec4(true, true, true, 7.0);
+            	system.setParticleForce(vec3(0.0));
+            	system.setParticleMass(1.0);
+            	system.setParticlePosition(vec3((r.x - 0.5) * Area, Height * 0.5 + r.w * TOP_SPREAD / sy, (r.y - 0.5) * Area));
+            	system.setParticleVelocity(vec3(0.0));
+            	system.setParticleColor(vec4(COLOR, 0.0));
+            	system.setParticleSize(mix(SizeMin, SizeMax, pow(r2.x, SIZE_BIAS)));
+            	system.setParticleLife(LIFE);
+            }
+
+        CustomCodeNodeAsset:
+          ClassType1: REFUID
+          String: ""
+        Description:
+          ClassType1: TEXT
+          String: ""
+        Examples:
+          ItemIndex: 0
+          ItemList: "Custom : System Built-In Values/Functions"
+        ID:
+          Variable: 100
+        Height:
+          Connection0:
+            NodeLevelID: 111
+            PortID: Output
+          Variable: 0.0
+        Locked:
+          Variable: false
+        ParticleIn:
+          ClassType2: PARTICLE
+          Connection0:
+            NodeLevelID: 61
+            PortID: Particle
+        ParticleOut:
+          ClassType2: PARTICLE
+          IOType: 1
+        SizeMax:
+          Connection0:
+            NodeLevelID: 113
+            PortID: Output
+          Variable: 0.0
+        SizeMin:
+          Connection0:
+            NodeLevelID: 112
+            PortID: Output
+          Variable: 0.0
+        Stage:
+          ItemIndex: 1
+          ItemList: "Vertex : Pixel"
+        Title:
+          String: Initialize Particle
+        UseExternalFile:
+          Variable: false
+        ngs_Height:
+          Variable: 400
+        ngs_Version:
+          String: 0.1.0
+      PositionX: -140
+      PositionY: 55
+      TemplateID: node_util_custom_container_spawn
+      TemplateVersionMinor: 1
+      Title1: Initialize Particle
+    Node4CheckEnabled: true
+    Node4CheckExists: true
+    Node5:
+      DependencyIndex: 5
+      LevelID: 25
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        ParticleIn:
+          ClassType2: PARTICLE
+          Connection0:
+            NodeLevelID: 100
+            PortID: ParticleOut
+        ParticleOut:
+          ClassType2: PARTICLE
+          IOType: 1
+      PositionX: -140
+      PositionY: 96
+      TemplateID: nodes_particle_spawn_end
+      Title1: Particle ( Spawn End )
+    Node5CheckValue: false
+    Node6:
+      DependencyIndex: 6
+      LevelID: 85
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        ParticleIn:
+          ClassType2: PARTICLE
+          Connection0:
+            NodeLevelID: 25
+            PortID: ParticleOut
+        ParticleOut:
+          ClassType2: PARTICLE
+          IOType: 1
+        Simulate:
+          Variable: true
+        Space:
+          ItemIndex: 1
+          ItemList: "World : Local"
+      PositionX: -150
+      PositionY: 780
+      TemplateID: nodes_particle_update_begin
+      Title1: Update Particle
+      Title2: Local Space
+    Node7:
+      DependencyIndex: 7
+      LevelID: 101
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Code:
+          ClassType1: TEXT
+          String: |
+            // ===== Settings (Update) ==================================================
+            // Speeds and distances are in world cm: they do NOT change with the object's Scale.
+            input_float Height; // height of the snow volume at Scale 1, cm (graph parameter, shared with Initialize)
+            const float FLOOR_FADE     = 30.0; // flakes fade out over this distance above FLOOR, world cm
+            const float FALL_SPEED_MIN = 20.0; // world cm/s
+            const float FALL_SPEED_MAX = 35.0; // world cm/s
+            const float SWAY           = 15.0; // side-to-side speed along X, world cm/s
+            const float SWAY_DEPTH     = 0.6;  // sway along Z, as a fraction of SWAY
+            const float SWAY_FREQ_MIN  = 0.8;  // sway frequency range, rad/s
+            const float SWAY_FREQ_MAX  = 1.7;
+            const float FADE_IN        = 0.7;  // s, fade in after birth
+            const float OPACITY        = 0.9;  // overall opacity
+            // ==========================================================================
+            
+            void main()
+            {
+            	// Object's Scale: local velocities are divided by it so world speeds stay the same.
+            	mat4 w = system.getMatrixWorld();
+            	vec3 s = max(vec3(length(w[0].xyz), length(w[1].xyz), length(w[2].xyz)), vec3(0.0001));
+            
+            	float t = system.getTimeElapsed();
+            	float k = system.getParticleAgeRatio();
+            	float seed = system.getParticleSeed();
+            	system.setParticleForce(vec3(0.0));
+            
+            	float FLOOR = -Height * 0.5; // bottom of the volume, where flakes disappear
+            	vec3 p = system.getParticlePosition();
+            	if (p.y < FLOOR) { system.killParticle(); return; }
+            
+            	// Each flake has its own fall speed, sway phase and frequency.
+            	float fall = mix(FALL_SPEED_MIN, FALL_SPEED_MAX, fract(sin(seed * 91.17 + 3.1) * 43758.5453));
+            	float f = mix(SWAY_FREQ_MIN, SWAY_FREQ_MAX, fract(seed * 13.7));
+            	vec3 v;
+            	v.x = sin(t * f + seed * 40.0) * SWAY / s.x;
+            	v.y = -fall / s.y;
+            	v.z = cos(t * f * 0.8 + seed * 25.0) * SWAY * SWAY_DEPTH / s.z;
+            	system.setParticleVelocity(v);
+            
+            	vec4 c = system.getParticleColor();
+            	c.a = smoothstep(0.0, FADE_IN, system.getParticleAge())
+            		* (1.0 - smoothstep(0.95, 1.0, k))
+            		* smoothstep(FLOOR, FLOOR + FLOOR_FADE / s.y, p.y) * OPACITY;
+            	system.setParticleColor(c);
+            }
+
+        CustomCodeNodeAsset:
+          ClassType1: REFUID
+          String: ""
+        Description:
+          ClassType1: TEXT
+          String: ""
+        Examples:
+          ItemIndex: 0
+          ItemList: "Custom : System Built-In Values/Functions"
+        ID:
+          Variable: 101
+        Height:
+          Connection0:
+            NodeLevelID: 111
+            PortID: Output
+          Variable: 0.0
+        Locked:
+          Variable: false
+        ParticleIn:
+          ClassType2: PARTICLE
+          Connection0:
+            NodeLevelID: 85
+            PortID: ParticleOut
+        ParticleOut:
+          ClassType2: PARTICLE
+          IOType: 1
+        Stage:
+          ItemIndex: 1
+          ItemList: "Vertex : Pixel"
+        Title:
+          String: Update Particle
+        UseExternalFile:
+          Variable: false
+        ngs_Height:
+          Variable: 400
+        ngs_Version:
+          String: 0.1.0
+      PositionX: -140
+      PositionY: 835
+      TemplateID: node_util_custom_container_update
+      Title1: Update Particle
+    Node7CheckEnabled: true
+    Node7CheckExists: true
+    Node8:
+      DependencyIndex: 8
+      LevelID: 15
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        ParticleIn:
+          ClassType2: PARTICLE
+          Connection0:
+            NodeLevelID: 101
+            PortID: ParticleOut
+        ParticleOut:
+          ClassType2: PARTICLE
+          IOType: 1
+      PositionX: -140
+      PositionY: 876
+      TemplateID: nodes_particle_update_end
+      Title1: Particle Update ( End )
+    Node8CheckValue: false
+    Node9:
+      DependencyIndex: 9
+      LevelID: 39
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        AlphaTestThreshold:
+          Variable: 0.0
+        AttributeUsageInfo:
+          String: "Position, Age, Life, Velocity, Size, Color"
+        BlendMode:
+          ItemIndex: 4
+          ItemList: "Disabled : Normal : Multiply : Add : Premultiplied Alpha : Glass : Colored Glass : Alpha Test : Alpha To Coverage : Screen : Min : Max"
+        ColorMaskA:
+          Variable: true
+        ColorMaskB:
+          Variable: true
+        ColorMaskG:
+          Variable: true
+        ColorMaskR:
+          Variable: true
+        CullMode:
+          ItemIndex: 1
+          ItemList: "Front : Back"
+        CustomMaterial:
+          Variable: true
+        DebugMode:
+          ItemIndex: 0
+          ItemList: "Disabled : RT 0 : RT 1 : RT 2 : RT 3 : RT All : Position : Velocity : Color ( no alpha ) : Color ( alpha ) : Life : Age : Size : Matrix ( Right ) : Matrix ( Up ) : Matrix ( Forward )"
+        DebugMultiplier:
+          Variable: 1.0
+        DepthFunction:
+          ItemIndex: 3
+          ItemList: "Never : Less : Equal : LessEqual : Greater : NotEqual : GreaterEqual : Always"
+        DepthTest:
+          Variable: true
+        DepthWrite:
+          Variable: false
+        FlipBackfaceNormal:
+          Variable: false
+        GeometryType:
+          ItemIndex: 0
+          ItemList: "Quad : Mesh"
+        ID:
+          String: Output_39
+        Mesh:
+          ClassType1: REFUID
+          String: ""
+        MeshMaterial:
+          ClassType1: REFUID
+          String: ""
+        Name:
+          String: SnowFlakes
+        OutputName:
+          String: Output
+        Particle:
+          ClassType2: PARTICLE
+          Connection0:
+            NodeLevelID: 15
+            PortID: ParticleOut
+        ParticleOut:
+          ClassType2: PARTICLE
+          IOType: 1
+        PolygonOffsetFactor:
+          Variable: 0.0
+        PolygonOffsetUnits:
+          Variable: 0.0
+        RTUsageInfo:
+          String: "RT 0, RT 1, RT 2"
+        RenderOrderOffset:
+          Variable: 0
+        ShadingRate:
+          ItemIndex: 0
+          ItemList: "1x1 (100%) : 2x2 (25%) : 4x2 (12.5%)"
+        ShadowColor:
+          ClassType1: COLOR
+          Variable: [1.0, 1.0, 1.0, 1.0]
+        ShadowDensity:
+          Variable: 1.0
+        ShadowMode:
+          ItemIndex: 0
+          ItemList: "None : Caster"
+        SortByDepth:
+          Variable: false
+        TwoSided:
+          Variable: true
+      PositionX: -150
+      PositionY: 1360
+      TemplateID: nodes_particle_output_begin
+      Title1: Output Quad ( World Space )
+    Node9CheckEnabled: true
+    Node9CheckExists: true
+    Node14:
+      DependencyIndex: 14
+      LevelID: 110
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 5
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [40.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: true
+        Group:
+          String: Snow
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: area
+        SortIndex:
+          Variable: 1
+        Step:
+          Variable: 0.1
+        Title:
+          String: Area (cm at Scale 1)
+        Tooltip:
+          String: ""
+      PositionX: -500
+      PositionY: 0
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: Area (cm at Scale 1)
+    Node15:
+      DependencyIndex: 15
+      LevelID: 111
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 5
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [60.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: true
+        Group:
+          String: Snow
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: height
+        SortIndex:
+          Variable: 2
+        Step:
+          Variable: 0.1
+        Title:
+          String: Height (cm at Scale 1)
+        Tooltip:
+          String: ""
+      PositionX: -500
+      PositionY: 100
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: Height (cm at Scale 1)
+    Node16:
+      DependencyIndex: 16
+      LevelID: 112
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 5
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [2.5, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: true
+        Group:
+          String: Snow
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: flakeSizeMin
+        SortIndex:
+          Variable: 3
+        Step:
+          Variable: 0.1
+        Title:
+          String: Flake Size Min (cm)
+        Tooltip:
+          String: ""
+      PositionX: -500
+      PositionY: 200
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: Flake Size Min (cm)
+    Node17:
+      DependencyIndex: 17
+      LevelID: 113
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 5
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [3.5, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: true
+        Group:
+          String: Snow
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: flakeSizeMax
+        SortIndex:
+          Variable: 4
+        Step:
+          Variable: 0.1
+        Title:
+          String: Flake Size Max (cm)
+        Tooltip:
+          String: ""
+      PositionX: -500
+      PositionY: 300
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: Flake Size Max (cm)
+    Node18:
+      DependencyIndex: 18
+      LevelID: 114
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 5
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [24.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: true
+        Group:
+          String: Snow
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: spawnRate
+        SortIndex:
+          Variable: 0
+        Step:
+          Variable: 1.0
+        Title:
+          String: Spawn Rate (flakes per second)
+        Tooltip:
+          String: ""
+      PositionX: -500
+      PositionY: -285
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: Spawn Rate (flakes per second)
+  IsSubGraph0: true
+  IsSubGraph1: true
+  IsSubGraph2: true
+  IsSubGraph3: true
+  LevelID: 0
+  NodeType: 3
+  PositionX: 0
+  PositionY: 0
+  TemplateID: nodes_main_subgraph
+  Title1: ""
+SystemID: dev.snap.particles

@@ -1,0 +1,65 @@
+- !<AssetImportMetadata/6168a7c9-eb3b-44cc-aac2-c78fa00f88b7>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 205058d7-f6bd-4f92-9413-163ffd28d5a0
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 205058d7-f6bd-4f92-9413-163ffd28d5a0
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> f0909a80-d894-4b78-a7db-657f4da233bf
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/f0909a80-d894-4b78-a7db-657f4da233bf>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 64a3c8ff-78c1-45cf-85f5-4d9e67e03d2d
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    body: false
+    debugLog: false
+    floatUntilGrabbed: false
+    handVelocityMultiplier: false
+    manipulation: false
+    respawnDrop: false
+    throwForce: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - manipulation: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      body: !<reference.BodyComponent> 00000000-0000-0000-0000-000000000000
+      floatUntilGrabbed: true
+      handVelocityMultiplier: !<float> 1.000000
+      throwForce: !<float> 150.000000
+      respawnDrop: !<float> 400.000000
+      debugLog: false
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input AssignableType_1 manipulation {"hint":"InteractableManipulation that moves the object"}'
+    - '// @input Component.BodyComponent body {"hint":"Physics Body of the object"}'
+    - '// @input bool floatUntilGrabbed = true {"hint":"On = the object hangs in the air until it is first grabbed. Off = it falls from the start"}'
+    - '// @input float handVelocityMultiplier = 1 {"hint":"Share of the hand velocity passed to the throw (Throw Lab ball: 0.3)", "widget":"slider", "min":0, "max":3, "step":0.05}'
+    - '// @input float throwForce = 150 {"hint":"Extra speed along the index finger on release, cm/s (Throw Lab ball: 150)", "widget":"slider", "min":0, "max":1000, "step":10}'
+    - '// @input float respawnDrop = 400 {"hint":"Falling this far (cm) below the start puts the object back at the start", "widget":"slider", "min":50, "max":2000, "step":10}'
+    - '// @input bool debugLog {"hint":"Print the throw speed to the Logger on every release"}'

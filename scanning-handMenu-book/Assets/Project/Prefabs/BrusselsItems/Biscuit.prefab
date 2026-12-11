@@ -1,0 +1,269 @@
+- !<ObjectPrefab/59db5b6b-3e90-4e6d-8730-7d1b724fc839>
+  PackagePath: ""
+  objects:
+    - !<own> 489ec86b-2e8e-4938-8095-566a4af10ca0
+  LazyLoading: false
+  RetainAssets: true
+  PreviewEnvironment: !<reference> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/0205eb09-5a24-49f6-813c-92064437ab8a>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 3ee64043-fdec-44b1-a25b-57342faa092b
+  Components:
+    []
+- !<SceneObject/25e4cd6a-9f58-48cc-8789-1b2aa80409df>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 0205eb09-5a24-49f6-813c-92064437ab8a
+  Components:
+    []
+- !<ScriptComponent/393ff230-3bc5-4339-9a3e-efdd9af2bae7>
+  PrefabRemaps:
+    []
+  Name: InteractableAudioFeedback
+  Enabled: true
+  ScriptAsset: !<reference> 1ad7da86-2c32-418c-bdf1-b7150c07c912
+  ScriptInputsDefault:
+    _playAudioOnTriggerEnd: true
+    _triggerEndAudioTrack: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      _playAudioOnTriggerStart: true
+      _triggerStartAudioTrack: !<reference.AudioTrackAsset> edad7d53-55da-40b1-9025-fad0e7207862
+      _playAudioOnTriggerEnd: true
+      _triggerEndAudioTrack: !<reference.AudioTrackAsset> 82028831-1631-4d7b-b548-ff6be4e0a2ba
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/3ee64043-fdec-44b1-a25b-57342faa092b>
+  PrefabRemaps:
+    []
+  Name: Speculoos biscuit
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> de37c70d-7308-4b67-b2c8-e9c59b8fc502
+- !<SceneObject/489ec86b-2e8e-4938-8095-566a4af10ca0>
+  PrefabRemaps:
+    - 0205eb09-5a24-49f6-813c-92064437ab8a: 0205eb09-5a24-49f6-7ec3-6df9bbc85475
+    - 25e4cd6a-9f58-48cc-8789-1b2aa80409df: 25e4cd6a-9f58-48cc-7876-e4d557fbf620
+    - 393ff230-3bc5-4339-9a3e-efdd9af2bae7: 393ff230-3bc5-4339-65c1-1022650d4518
+    - 3ee64043-fdec-44b1-a25b-57342faa092b: 3ee64043-fdec-44b1-5da4-a8cbd055f6d4
+    - 489ec86b-2e8e-4938-8095-566a4af10ca0: 489ec86b-2e8e-4938-7f6a-a995b50ef35f
+    - 92f38a58-be6b-4b90-bc5f-9a59c6d03dc7: 92f38a58-be6b-4b90-43a0-65a6392fc238
+    - 94197a62-18ad-4c0c-8d9a-196f03f3dfd8: 94197a62-18ad-4c0c-7265-e690fc0c2027
+    - af8d103f-5964-48fa-ac9f-b7cb287d03b6: af8d103f-5964-48fa-5360-4834d782fc49
+    - d2104914-e293-4dbb-824e-4363977416da: d2104914-e293-4dbb-7db1-bc9c688be925
+    - de37c70d-7308-4b67-b2c8-e9c59b8fc502: de37c70d-7308-4b67-4d37-163a64703afd
+    - f54f018e-cb3f-4127-89c3-926f5f6666fb: f54f018e-cb3f-4127-763c-6d90a0999904
+  Name: Biscuit
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 33.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> af8d103f-5964-48fa-ac9f-b7cb287d03b6
+  Components:
+    - !<own> f54f018e-cb3f-4127-89c3-926f5f6666fb
+    - !<own> 94197a62-18ad-4c0c-8d9a-196f03f3dfd8
+    - !<own> 92f38a58-be6b-4b90-bc5f-9a59c6d03dc7
+    - !<own> 393ff230-3bc5-4339-9a3e-efdd9af2bae7
+    - !<own> d2104914-e293-4dbb-824e-4363977416da
+- !<ScriptComponent/92f38a58-be6b-4b90-bc5f-9a59c6d03dc7>
+  PrefabRemaps:
+    []
+  Name: InteractableManipulation
+  Enabled: true
+  ScriptAsset: !<reference> 664b556b-1946-4c2c-866a-e675b4e86006
+  ScriptInputsDefault:
+    manipulateRootSceneObject: true
+    enableTranslation: true
+    enableRotation: true
+    minimumScaleFactor: true
+    maximumScaleFactor: true
+    enableStretchZ: true
+    zStretchFactorMin: true
+    zStretchFactorMax: true
+    useFilter: true
+    showTranslationProperties: true
+    _enableXTranslation: true
+    _enableYTranslation: true
+    _enableZTranslation: true
+    showRotationProperties: true
+    _rotationAxis: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      manipulateRootSceneObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      enableTranslation: true
+      enableRotation: true
+      enableScale: false
+      minimumScaleFactor: 0.250000
+      maximumScaleFactor: !<float> 20.000000
+      enableStretchZ: true
+      zStretchFactorMin: !<float> 1.000000
+      zStretchFactorMax: !<float> 12.000000
+      useFilter: true
+      showTranslationProperties: false
+      _enableXTranslation: true
+      _enableYTranslation: true
+      _enableZTranslation: true
+      showRotationProperties: false
+      _rotationAxis: All
+  ScriptTypes:
+    "":
+      {}
+- !<ScriptComponent/94197a62-18ad-4c0c-8d9a-196f03f3dfd8>
+  PrefabRemaps:
+    []
+  Name: Interactable
+  Enabled: true
+  ScriptAsset: !<reference> 652e631a-22d0-4941-9f74-2943df59f34c
+  ScriptInputsDefault:
+    targetingMode: true
+    ignoreInteractionPlane: true
+    keepHoverOnTrigger: true
+    enableInstantDrag: true
+    isScrollable: true
+    allowMultipleInteractors: true
+    enablePokeDirectionality: true
+    acceptableXDirections: true
+    acceptableYDirections: true
+    acceptableZDirections: true
+    useFilteredPinch: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      targetingMode: !<float> 3.000000
+      targetingVisual: !<float> 2.000000
+      ignoreInteractionPlane: false
+      includeCollidersInPhysics: true
+      keepHoverOnTrigger: false
+      enableInstantDrag: false
+      isScrollable: false
+      allowMultipleInteractors: true
+      enablePokeDirectionality: false
+      acceptableXDirections: !<float> 0.000000
+      acceptableYDirections: !<float> 0.000000
+      acceptableZDirections: !<float> 1.000000
+      useFilteredPinch: false
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/af8d103f-5964-48fa-ac9f-b7cb287d03b6>
+  PrefabRemaps:
+    []
+  Name: Speculoos Biscuit
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.084000, y: 0.120000, z: -0.948000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 8.000000, y: 8.000000, z: 8.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 25e4cd6a-9f58-48cc-8789-1b2aa80409df
+  Components:
+    []
+- !<ScriptComponent/d2104914-e293-4dbb-824e-4363977416da>
+  PrefabRemaps:
+    []
+  Name: PhysicsThrowController
+  Enabled: true
+  ScriptAsset: !<reference> 205058d7-f6bd-4f92-9413-163ffd28d5a0
+  ScriptInputsDefault:
+    floatUntilGrabbed: true
+    handVelocityMultiplier: true
+    throwForce: true
+    respawnDrop: true
+    debugLog: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      manipulation: !<MappingBased.AssignableType_1> 92f38a58-be6b-4b90-bc5f-9a59c6d03dc7
+      body: !<reference.BodyComponent> f54f018e-cb3f-4127-89c3-926f5f6666fb
+      floatUntilGrabbed: true
+      handVelocityMultiplier: !<float> 1.000000
+      throwForce: !<float> 150.000000
+      respawnDrop: !<float> 400.000000
+      debugLog: false
+  ScriptTypes:
+    "":
+      {}
+- !<RenderMeshVisual/de37c70d-7308-4b67-b2c8-e9c59b8fc502>
+  PrefabRemaps:
+    []
+  Name: ""
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> a3a543f8-34ce-4416-aaf5-1ed882c2d3e7
+  Mesh: !<reference> 265e0f96-c289-4004-bfaf-f1a90c0a8b44
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<BodyComponent/f54f018e-cb3f-4127-89c3-926f5f6666fb>
+  PrefabRemaps:
+    []
+  Name: Physics Body
+  Enabled: true
+  Shape: !<Box>
+    FitVisual: false
+    Size: {x: 6.984000, y: 6.768000, z: 1.896000}
+  Matter: !<reference> 00000000-0000-0000-0000-000000000000
+  Filter: !<reference> 00000000-0000-0000-0000-000000000000
+  OverlapFilter: !<reference> 00000000-0000-0000-0000-000000000000
+  WorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  EnableSmoothing: false
+  PositionTension: 30.000000
+  RotationTension: 30.000000
+  ForceCompound: false
+  ExcludeFromParentCompounding: false
+  Intangible: false
+  ShowCollider: false
+  Dynamic: true
+  BodySetting: Mass
+  BodySettingValue: 1.000000
+  Damping: 0.000000
+  AngularDamping: 0.000000

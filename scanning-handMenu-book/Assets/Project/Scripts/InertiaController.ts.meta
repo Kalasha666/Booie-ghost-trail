@@ -1,0 +1,104 @@
+- !<AssetImportMetadata/b7a25bb0-e2b1-479c-8e6c-6e468a7b3150>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 259bf0ac-f862-433b-acad-08c227d6ce4a
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 259bf0ac-f862-433b-acad-08c227d6ce4a
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 9ddd01d5-f751-4a56-9abc-e033342fae2e
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/9ddd01d5-f751-4a56-9abc-e033342fae2e>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: f61b139a-8e78-4788-a175-ca322a0b75d3
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    chains: false
+    damping: false
+    enableWind: false
+    excludeBones: false
+    gravity: false
+    inertia: false
+    intensity: false
+    maxAngle: false
+    preset: false
+    singleBones: false
+    stiffness: false
+    variation: false
+    windDirection: false
+    windFlutter: false
+    windFrequency: false
+    windGust: false
+    windStrength: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - chains: !<reference.SceneObject[]>
+        []
+      singleBones: !<reference.SceneObject[]>
+        []
+      excludeBones: !<reference.SceneObject[]>
+        []
+      intensity: !<float> 1.000000
+      preset: 2
+      stiffness: !<float> 120.000000
+      damping: !<float> 9.000000
+      maxAngle: !<float> 35.000000
+      inertia: !<float> 1.000000
+      variation: 0.150000
+      gravity: !<float> 0.000000
+      enableWind: false
+      windDirection: !<Vec3> {x: 1.000000, y: 0.000000, z: 0.300000}
+      windStrength: !<float> 60.000000
+      windGust: 0.600000
+      windFrequency: 1.200000
+      windFlutter: 0.400000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"group_start", "label":"Bones"}'
+    - '// @input SceneObject[] chains = {} {"hint":"First bone of each chain. All its child bones are included automatically"}'
+    - '// @input SceneObject[] singleBones = {} {"hint":"Single bones: only the bone itself, without its children (e.g. the neck)"}'
+    - '// @input SceneObject[] excludeBones = {} {"hint":"Bones left out of the chains, with their children (e.g. the eyes, driven by EyeLookController)"}'
+    - '// @input float intensity = 1 {"hint":"Overall strength: 0 = off (pure animation), 1 = full effect", "widget":"slider", "min":0, "max":1, "step":0.01}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Motion"}'
+    - '// @input int preset = 2 {"hint":"Ready-made feel. Choose Custom to set the values by hand", "widget":"combobox", "values":[{"label":"Custom", "value":0}, {"label":"Soft", "value":1}, {"label":"Normal", "value":2}, {"label":"Stiff", "value":3}, {"label":"Jelly", "value":4}]}'
+    - '// @input float stiffness = 120 {"hint":"Pull back to the animated pose: higher = stiffer, less floppy", "widget":"slider", "min":10, "max":400, "step":1, "showIf":"preset", "showIfValue":0}'
+    - '// @input float damping = 9 {"hint":"Damping: higher = settles faster, fewer wobbles", "widget":"slider", "min":0, "max":30, "step":0.1, "showIf":"preset", "showIfValue":0}'
+    - '// @input float maxAngle = 35 {"hint":"Maximum bend away from the animated pose, degrees", "widget":"slider", "min":0, "max":90, "step":1, "showIf":"preset", "showIfValue":0}'
+    - '// @input float inertia = 1 {"hint":"How much the bones lag behind when the ghost moves: 0 = move with the body, 1 = full lag", "widget":"slider", "min":0, "max":1, "step":0.01}'
+    - "// @input float variation = 0.15 {\"hint\":\"Per-bone difference in stiffness and damping, so the bones don't move in unison. 0 = all the same\", \"widget\":\"slider\", \"min\":0, \"max\":0.5, \"step\":0.01}"
+    - '// @input float gravity {"hint":"Extra pull down, cm/s^2 (0 = a floating ghost)", "widget":"slider", "min":0, "max":200, "step":1}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Wind"}'
+    - '// @input bool enableWind {"hint":"Bones sway on their own, even when the ghost stands still"}'
+    - '// @input vec3 windDirection = {1,0,0.3} {"hint":"Wind direction in world space (normalized automatically)", "showIf":"enableWind"}'
+    - '// @input float windStrength = 60 {"hint":"Wind strength, cm/s^2", "widget":"slider", "min":0, "max":300, "step":1, "showIf":"enableWind"}'
+    - '// @input float windGust = 0.6 {"hint":"Gusts: 0 = steady wind, 1 = strength swings between 0 and 2x", "widget":"slider", "min":0, "max":1, "step":0.01, "showIf":"enableWind"}'
+    - '// @input float windFrequency = 1.2 {"hint":"How fast the gusts change, per second", "widget":"slider", "min":0.1, "max":5, "step":0.05, "showIf":"enableWind"}'
+    - "// @input float windFlutter = 0.4 {\"hint\":\"Random flutter across the wind, so the bones don't move in unison\", \"widget\":\"slider\", \"min\":0, \"max\":1, \"step\":0.01, \"showIf\":\"enableWind\"}"
+    - '// @ui {"widget":"group_end"}'

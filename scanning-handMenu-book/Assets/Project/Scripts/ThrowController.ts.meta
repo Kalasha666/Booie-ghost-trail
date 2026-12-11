@@ -1,0 +1,59 @@
+- !<AssetImportMetadata/e38ee774-0ebd-418d-aec2-65078c2b28cd>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 445f3a2c-3753-4e05-b04b-b0548510e39a
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 445f3a2c-3753-4e05-b04b-b0548510e39a
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> dd774115-98bd-472e-9d63-1c35580bfdd7
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/dd774115-98bd-472e-9d63-1c35580bfdd7>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 3a3adcf7-032e-4442-a9c4-6318d7c5ffdc
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    damping: false
+    manipulation: false
+    maxThrowSpeed: false
+    minThrowSpeed: false
+    throwRoot: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - manipulation: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      throwRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      damping: !<float> 2.000000
+      minThrowSpeed: !<float> 8.000000
+      maxThrowSpeed: !<float> 120.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input AssignableType_1 manipulation {"hint":"InteractableManipulation that moves the object"}'
+    - '// @input SceneObject throwRoot {"hint":"The object InteractableManipulation moves (its Manipulate Root)"}'
+    - '// @input float damping = 2 {"hint":"How quickly the glide slows, per second. Higher stops sooner", "widget":"slider", "min":0.5, "max":10, "step":0.1}'
+    - '// @input float minThrowSpeed = 8 {"hint":"Slower releases (cm/s) are a plain let-go, no throw", "widget":"slider", "min":0, "max":50, "step":1}'
+    - '// @input float maxThrowSpeed = 120 {"hint":"Faster releases (cm/s) are capped at this speed", "widget":"slider", "min":20, "max":400, "step":5}'

@@ -1,0 +1,335 @@
+- !<AssetImportMetadata/e8ee4d3c-41b6-4e19-9dff-a5b5137d3879>
+  ImportedAssetIds:
+    ObjectPrefab: !<reference> 1f9fd2bb-ec40-4a61-8f9e-3cd820cbf588
+  ImporterName: ObjectPrefabImporter
+  PrimaryAsset: !<reference> 1f9fd2bb-ec40-4a61-8f9e-3cd820cbf588
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    ObjectPrefab: !<own> 90e45c2c-a713-4fc9-b239-8237650e494f
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/32890186-ae43-4ec5-6b41-5d97d18e2832>
+  PrefabRemaps:
+    []
+  Name: WandLine
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 5.000000, z: -100.000000}
+    Rotation: {x: 0.000000, y: 90.000000, z: 0.000000}
+    Scale: {x: 20.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9e59acca-6542-46cb-7ab6-c03dfe487d28
+  Components:
+    - !<own> 74bc0327-ab47-4a0f-4d03-789243e15c6a
+    - !<own> dbe61ba1-7ca5-4c86-76c4-69791048efc8
+    - !<own> 69db4a13-eb9d-4d71-4f89-d145482ed91f
+    - !<own> ea4c907e-0bf1-4623-4ea9-73ba2463fc65
+    - !<own> 343eb64f-517c-46f0-7676-2232af7c1356
+    - !<own> 6495d927-179f-4d2b-5663-b02f2e577df6
+    - !<own> 3b73e949-ef75-460f-6286-0c71e52d1762
+    - !<own> e8a6eceb-04fd-4131-4b42-b19ec6f11a8d
+- !<AnimationPlayer/343eb64f-517c-46f0-7676-2232af7c1356>
+  PrefabRemaps:
+    []
+  Name: Animation Player
+  Enabled: false
+  Autoplay: true
+  ClipRangeType: Frames
+  AnimationClips:
+    - !<AnimationClip>
+      AnimationAsset: !<reference> f7f1fd8f-7783-40a8-a73d-1ff2bf517f28
+      Name: Animation Asset Clip 2
+      Weight: 1.000000
+      PlaybackSpeed: 1.000000
+      Begin: 0.000000
+      End: 1.000000
+      Offset: 0.000000
+      Reversed: false
+      Disabled: false
+      BlendMode: Default
+      ScaleMode: Multiply
+      PlaybackMode: Loop
+- !<ScriptComponent/3b73e949-ef75-460f-6286-0c71e52d1762>
+  PrefabRemaps:
+    []
+  Name: WandHandController
+  Enabled: true
+  ScriptAsset: !<reference> d30dd15c-b91e-4460-9def-6db98a2d937d
+  ScriptInputsDefault:
+    handType: true
+    pickupRadius: true
+    pullTime: true
+    gripStyle: true
+    fistTilt: true
+    startSpeed: true
+    stopSpeed: true
+    stillTime: true
+    throwEnabled: true
+    throwSpeed: true
+    throwBoost: true
+    throwDrag: true
+    throwSpin: true
+    regrabDelay: true
+    hoverBob: true
+    hoverSpin: true
+    tipAxis: true
+    gripOffset: true
+    gripShift: true
+    followSpeed: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      handType: right
+      mode: !<float> 1.000000
+      pickupRadius: !<float> 12.000000
+      pullTime: 0.400000
+      gripStyle: !<float> 0.000000
+      fistTilt: !<float> 40.000000
+      drawTrigger: !<float> 1.000000
+      startSpeed: !<float> 35.000000
+      stopSpeed: !<float> 12.000000
+      stillTime: 0.300000
+      throwEnabled: true
+      throwSpeed: !<float> 120.000000
+      throwBoost: 1.500000
+      throwDrag: !<float> 3.000000
+      throwSpin: 1.500000
+      regrabDelay: !<float> 1.000000
+      hoverBob: !<float> 1.000000
+      hoverSpin: !<float> 15.000000
+      drawer: !<MappingBased.AssignableType_1> 6495d927-179f-4d2b-5663-b02f2e577df6
+      interactable: !<MappingBased.AssignableType_2> 69db4a13-eb9d-4d71-4f89-d145482ed91f
+      manipulation: !<MappingBased.AssignableType_3> ea4c907e-0bf1-4623-4ea9-73ba2463fc65
+      tipAxis: !<Vec3> {x: 1.000000, y: 0.000000, z: 0.000000}
+      gripOffset: !<float> 6.000000
+      gripShift: !<Vec3> {x: 0.000000, y: 0.000000, z: 0.000000}
+      followSpeed: !<float> 25.000000
+  ScriptTypes:
+    "":
+      {}
+- !<ScriptComponent/6495d927-179f-4d2b-5663-b02f2e577df6>
+  PrefabRemaps:
+    []
+  Name: WandLineDrawer
+  Enabled: true
+  ScriptAsset: !<reference> 2453e693-59eb-419c-9174-94f9f90d180e
+  ScriptInputsDefault:
+    fadeMode: true
+    keepTime: true
+    fadeTime: true
+    width: true
+    minStep: true
+    subdivisions: true
+    headColor: true
+    tailColor: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      interactable: !<MappingBased.AssignableType_1> 69db4a13-eb9d-4d71-4f89-d145482ed91f
+      tip: !<reference.SceneObject> 9e59acca-6542-46cb-7ab6-c03dfe487d28
+      material: !<reference.Material> 2d0f1e48-9a83-4fdf-9bcc-c86ef49f7e2d
+      fadeMode: !<float> 0.000000
+      keepTime: !<float> 0.000000
+      lifeTime: !<float> 6.000000
+      fadeTime: !<float> 2.000000
+      width: 0.800000
+      minStep: 0.300000
+      subdivisions: !<float> 6.000000
+      headColor: !<Vec3> {x: 0.750000, y: 0.950000, z: 1.000000}
+      tailColor: !<Vec3> {x: 0.700000, y: 0.350000, z: 1.000000}
+  ScriptTypes:
+    "":
+      {}
+- !<ScriptComponent/69db4a13-eb9d-4d71-4f89-d145482ed91f>
+  PrefabRemaps:
+    []
+  Name: Interactable
+  Enabled: true
+  ScriptAsset: !<reference> 652e631a-22d0-4941-9f74-2943df59f34c
+  ScriptInputsDefault:
+    targetingMode: true
+    ignoreInteractionPlane: true
+    includeCollidersInPhysics: true
+    keepHoverOnTrigger: true
+    isScrollable: true
+    allowMultipleInteractors: true
+    enablePokeDirectionality: true
+    acceptableXDirections: true
+    acceptableYDirections: true
+    acceptableZDirections: true
+    useFilteredPinch: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      targetingMode: !<float> 3.000000
+      targetingVisual: !<float> 2.000000
+      ignoreInteractionPlane: false
+      includeCollidersInPhysics: false
+      keepHoverOnTrigger: false
+      enableInstantDrag: true
+      isScrollable: false
+      allowMultipleInteractors: true
+      enablePokeDirectionality: false
+      acceptableXDirections: !<float> 0.000000
+      acceptableYDirections: !<float> 0.000000
+      acceptableZDirections: !<float> 1.000000
+      useFilteredPinch: false
+  ScriptTypes:
+    "":
+      {}
+- !<RenderMeshVisual/74bc0327-ab47-4a0f-4d03-789243e15c6a>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 5b1cebf7-5d8b-49e3-b933-0ab01b2ee86b
+  Mesh: !<reference> c200fe5f-a1f3-4dfd-b221-4a1a1de5a966
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<VFXComponent/815940b7-e996-4d2c-7aa6-cddad94be5a9>
+  PrefabRemaps:
+    []
+  Name: VFX Component
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  VFXAsset: !<reference> c4ab636e-a691-4f13-a43f-8a31e8329741
+  SystemRenderLayerInfoMap:
+    {}
+- !<ObjectPrefabAssetData/90e45c2c-a713-4fc9-b239-8237650e494f>
+  Prototype: !<ObjectOwner/0ef1e778-bc17-495f-a5df-0de75acf3dc5>
+    PackagePath: ""
+    objects:
+      - !<own> 32890186-ae43-4ec5-6b41-5d97d18e2832
+- !<SceneObject/9e59acca-6542-46cb-7ab6-c03dfe487d28>
+  PrefabRemaps:
+    []
+  Name: WandMagic
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 9.900000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 815940b7-e996-4d2c-7aa6-cddad94be5a9
+- !<ColliderComponent/dbe61ba1-7ca5-4c86-76c4-69791048efc8>
+  PrefabRemaps:
+    []
+  Name: Physics Collider
+  Enabled: true
+  Shape: !<Box>
+    FitVisual: true
+    Size: {x: 15.000000, y: 15.000000, z: 15.000000}
+  Matter: !<reference> 00000000-0000-0000-0000-000000000000
+  Filter: !<reference> 00000000-0000-0000-0000-000000000000
+  OverlapFilter: !<reference> 00000000-0000-0000-0000-000000000000
+  WorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  EnableSmoothing: false
+  PositionTension: 30.000000
+  RotationTension: 30.000000
+  ForceCompound: false
+  ExcludeFromParentCompounding: false
+  Intangible: false
+  ShowCollider: false
+- !<ScriptComponent/e8a6eceb-04fd-4131-4b42-b19ec6f11a8d>
+  PrefabRemaps:
+    []
+  Name: ShapeGestureController
+  Enabled: true
+  ScriptAsset: !<reference> 1e5a6b95-206d-4721-825f-2926e8346a0e
+  ScriptInputsDefault:
+    minScore: true
+    minSize: true
+    verbose: true
+    colorizeLine: true
+    recognizedKeepTime: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      drawer: !<MappingBased.AssignableType_1> 6495d927-179f-4d2b-5663-b02f2e577df6
+      minScore: 0.300000
+      minSize: !<float> 8.000000
+      verbose: true
+      colorizeLine: true
+      recognizedKeepTime: !<float> 3.000000
+  ScriptTypes:
+    "":
+      {}
+- !<ScriptComponent/ea4c907e-0bf1-4623-4ea9-73ba2463fc65>
+  PrefabRemaps:
+    []
+  Name: InteractableManipulation
+  Enabled: true
+  ScriptAsset: !<reference> 664b556b-1946-4c2c-866a-e675b4e86006
+  ScriptInputsDefault:
+    manipulateRootSceneObject: true
+    enableTranslation: true
+    enableRotation: true
+    enableScale: true
+    minimumScaleFactor: true
+    maximumScaleFactor: true
+    enableStretchZ: true
+    zStretchFactorMin: true
+    zStretchFactorMax: true
+    useFilter: true
+    showTranslationProperties: true
+    _enableXTranslation: true
+    _enableYTranslation: true
+    _enableZTranslation: true
+    showRotationProperties: true
+    _rotationAxis: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      manipulateRootSceneObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      enableTranslation: true
+      enableRotation: true
+      enableScale: true
+      minimumScaleFactor: 0.250000
+      maximumScaleFactor: !<float> 20.000000
+      enableStretchZ: true
+      zStretchFactorMin: !<float> 1.000000
+      zStretchFactorMax: !<float> 12.000000
+      useFilter: true
+      showTranslationProperties: false
+      _enableXTranslation: true
+      _enableYTranslation: true
+      _enableZTranslation: true
+      showRotationProperties: false
+      _rotationAxis: All
+  ScriptTypes:
+    "":
+      {}

@@ -1,0 +1,49 @@
+- !<AssetImportMetadata/a860cda7-67d5-443d-bd3d-62ef3f7b922f>
+  ImportedAssetIds:
+    VFXGraph: !<reference> 3557d27a-ebe5-45e6-bf90-157ea46898f3
+  ImporterName: VFXAssetImporter
+  PrimaryAsset: !<reference> 3557d27a-ebe5-45e6-bf90-157ea46898f3
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    VFXGraph: !<own> cfb4e58a-79fc-49ac-96ad-8e24e3276153
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<VFXAssetData/cfb4e58a-79fc-49ac-96ad-8e24e3276153>
+  SystemPassProperties:
+    0: !<VFXSystemPassProperties>
+      PassPropertiesMap:
+        feedback_0: !<VFXPassProperties>
+          PropertyMap:
+            {}
+          Defines:
+            []
+          Mesh: !<reference> 00000000-0000-0000-0000-000000000000
+        render_0_0: !<VFXPassProperties>
+          PropertyMap:
+            baseTex:
+              typeIdx: 9
+              value:
+                id: 0fc095cf-82c2-498a-9100-1a830eecb6b2
+                sampler:
+                  filteringMode: Bilinear
+                  wrapModeU: ClampToEdge
+                  wrapModeV: ClampToEdge
+                  wrapModeW: ClampToEdge
+                  borderColor: {x: 0.000000, y: 0.000000, z: 0.000000, w: 0.000000}
+                  mipmaps: false
+                type: Texture2D
+          Defines:
+            []
+          Mesh: !<reference> 00000000-0000-0000-0000-000000000000
+        simulate_0: !<VFXPassProperties>
+          PropertyMap:
+            {}
+          Defines:
+            []
+          Mesh: !<reference> 00000000-0000-0000-0000-000000000000

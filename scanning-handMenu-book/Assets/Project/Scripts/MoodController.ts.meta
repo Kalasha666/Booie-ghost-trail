@@ -1,0 +1,138 @@
+- !<AssetImportMetadata/b6ed38b1-22d1-484d-bd4b-2738b7094335>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 574af0df-1bbb-4c13-8e71-47cfb3c94720
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 574af0df-1bbb-4c13-8e71-47cfb3c94720
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 411e5563-53b9-4e83-b0f5-cd9084f41fab
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/411e5563-53b9-4e83-b0f5-cd9084f41fab>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: f6a7db96-06c6-4389-90a3-534f7823421e
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    allowPoke: false
+    angryExpression: false
+    angryTime: false
+    animation: false
+    animator: false
+    annoyedExpression: false
+    annoyedTime: false
+    audioManager: false
+    blissExpression: false
+    debugPet: false
+    happyExpression: false
+    happyReaction: false
+    happyTime: false
+    head: false
+    headOffset: false
+    interactable: false
+    laughExpression: false
+    laughReaction: false
+    mousePets: false
+    ohExpression: false
+    ohTime: false
+    openHandLength: false
+    petRadius: false
+    petStepTime: false
+    pinchTapAngers: false
+    reactionHold: false
+    strokeAmount: false
+    touchSpeech: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - interactable: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      animation: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      head: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      ohExpression: OH
+      annoyedExpression: ANNOYED
+      angryExpression: DEVIL
+      happyExpression: HAPPY
+      blissExpression: BLINK
+      laughExpression: LAUGH
+      ohTime: !<float> 3.000000
+      annoyedTime: !<float> 6.000000
+      angryTime: !<float> 8.000000
+      pinchTapAngers: false
+      allowPoke: false
+      headOffset: !<float> 28.000000
+      petRadius: !<float> 14.000000
+      openHandLength: !<float> 13.000000
+      strokeAmount: !<float> 3.000000
+      petStepTime: 1.500000
+      happyTime: !<float> 3.000000
+      mousePets: false
+      debugPet: false
+      animator: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+      happyReaction: ANIM_03_HAPPY_REACTION
+      laughReaction: ANIM_08_EXCITED_SPIN
+      reactionHold: 0.500000
+      audioManager: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      touchSpeech: Booie-touch
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input AssignableType_1 interactable {"hint":"Interactable of the character: pokes on it make it angry"}'
+    - '// @input AssignableType_2 animation {"hint":"AnimationController of the character: shows the faces"}'
+    - '// @input SceneObject head {"hint":"Head of the character (the head bone, e.g. BN_Head): the hand pets it here"}'
+    - '// @ui {"widget":"group_start", "label":"Faces"}'
+    - '// @input string ohExpression = "OH" {"hint":"Face after the first poke"}'
+    - '// @input string annoyedExpression = "ANNOYED" {"hint":"Face after the second poke"}'
+    - '// @input string angryExpression = "DEVIL" {"hint":"Face after the third poke"}'
+    - '// @input string happyExpression = "HAPPY" {"hint":"Face while it is petted"}'
+    - '// @input string blissExpression = "BLINK" {"hint":"Face after petting for a while (blissful closed eyes)"}'
+    - '// @input string laughExpression = "LAUGH" {"hint":"Face after petting even longer"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Poke"}'
+    - '// @input float ohTime = 3 {"hint":"Seconds OH waits for the next poke before it calms down", "widget":"slider", "min":0.5, "max":20, "step":0.5}'
+    - '// @input float annoyedTime = 6 {"hint":"Seconds ANNOYED waits for the next poke before it calms down. 0 = stays annoyed", "widget":"slider", "min":0, "max":20, "step":0.5}'
+    - '// @input float angryTime = 8 {"hint":"Seconds it stays angry before it calms down by itself (petting calms it at once)", "widget":"slider", "min":0.5, "max":30, "step":0.5}'
+    - '// @input bool pinchTapAngers {"hint":"On = a short hand pinch-tap also counts as a poke. (A mouse click in Preview always does)"}'
+    - '// @input bool allowPoke {"hint":"On = finger pokes reach the character (adds Poke to its Interactable). Off = only pinches; a finger entering the collider would otherwise block close grabs on device"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Pet"}'
+    - '// @input float headOffset = 28 {"hint":"Height (cm) of the petting spot above the head bone (the Ghost: top of the head is ~28 cm above BN_Head)", "widget":"slider", "min":-20, "max":60, "step":0.5}'
+    - '// @input float petRadius = 14 {"hint":"Radius (cm) around the petting spot where the palm counts", "widget":"slider", "min":2, "max":40, "step":0.5}'
+    - '// @input float openHandLength = 13 {"hint":"Open hand: fingertip-to-wrist distance (cm) at least this. A fist or a pointing finger is shorter", "widget":"slider", "min":5, "max":20, "step":0.5}'
+    - '// @input float strokeAmount = 3 {"hint":"How much the palm must move over the head (cm, within about half a second) to count as petting", "widget":"slider", "min":0.5, "max":20, "step":0.5}'
+    - '// @input float petStepTime = 1.5 {"hint":"Seconds of petting for each next step up the mood (DEVIL > ANNOYED > OH > calm > HAPPY > BLINK > LAUGH)", "widget":"slider", "min":0.2, "max":10, "step":0.1}'
+    - '// @input float happyTime = 3 {"hint":"Seconds after the petting stops before it goes back to neutral", "widget":"slider", "min":0.5, "max":20, "step":0.5}'
+    - '// @input bool mousePets {"hint":"On = moving the mouse cursor over the upper half of the head counts as petting (for testing in Preview, where there are no hands)"}'
+    - '// @input bool debugPet {"hint":"Print the petting check (hand over the head, open, movement) once a second"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Body reactions"}'
+    - '// @input AssignableType_3 animator {"hint":"GhostAnimator of the character. Empty = faces only, no body reactions"}'
+    - '// @input string happyReaction = "ANIM_03_HAPPY_REACTION" {"hint":"Cue played when petting makes it happy. Empty = none"}'
+    - '// @input string laughReaction = "ANIM_08_EXCITED_SPIN" {"hint":"Cue played when petting makes it laugh. Empty = none"}'
+    - "// @input float reactionHold = 0.5 {\"hint\":\"While a body reaction plays and this many seconds after it, the mood stays as it is: petting doesn't step it up, pokes are ignored, it doesn't calm down. Then the next step needs a full Pet Step Time of petting\", \"widget\":\"slider\", \"min\":0, \"max\":5, \"step\":0.1}"
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Voice"}'
+    - "// @input Component.ScriptComponent audioManager {\"hint\":\"AudioManager (object 'Audio'): the touch sound plays when petting makes Booie laugh (the happiest step). Empty = silent\"}"
+    - '// @input string touchSpeech = "Booie-touch" {"hint":"Speech file name played when petting makes Booie laugh (LAUGH face, with the Laugh Reaction cue), only when Booie says nothing else"}'
+    - '// @ui {"widget":"group_end"}'

@@ -1,0 +1,156 @@
+- !<AssetImportMetadata/8f30e22a-935d-4fd9-bf73-b3f6bb7f53bd>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 2776db0f-d7e5-4c46-bf0c-793be690aca8
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 2776db0f-d7e5-4c46-bf0c-793be690aca8
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> bdb04536-c022-46ac-aa40-6bf5889a69eb
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/bdb04536-c022-46ac-aa40-6bf5889a69eb>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 59135e85-7541-4952-be91-1b6ed4fae70c
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    animationPlayer: false
+    autoBlink: false
+    autoBlinkMax: false
+    autoBlinkMin: false
+    bakedBody: false
+    bakedEyes: false
+    bakedNames: false
+    bakedThreshold: false
+    blinkClose: false
+    blinkExpressions: false
+    blinkHold: false
+    blinkOpen: false
+    blinkShape: false
+    blinkTransition: false
+    clipExpressions: false
+    expressionFade: false
+    interactable: false
+    meshVisuals: false
+    playOnStart: false
+    skin: false
+    startClip: false
+    syllableMax: false
+    syllableMin: false
+    talkMax: false
+    talkMin: false
+    talkPause: false
+    talkShape: false
+    tapTest: false
+    testExpression: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - animationPlayer: !<reference.AnimationPlayer> 00000000-0000-0000-0000-000000000000
+      playOnStart: true
+      startClip: ""
+      meshVisuals: !<reference.RenderMeshVisual[]>
+        []
+      clipExpressions: 1
+      expressionFade: 0.200000
+      bakedNames: !<string[]>
+        - ANNOYED
+        - BLINK
+        - DEVIL
+        - HAPPY
+        - LAUGH
+        - MOUTH OPEN
+        - OH
+      bakedBody: !<reference.RenderMeshVisual[]>
+        []
+      bakedEyes: !<reference.RenderMeshVisual[]>
+        []
+      skin: !<reference.Skin> 00000000-0000-0000-0000-000000000000
+      bakedThreshold: 0.800000
+      blinkTransition: true
+      blinkExpressions: !<string[]>
+        - DEVIL
+      blinkShape: BLINK
+      blinkClose: 0.100000
+      blinkHold: !<float> 0.000000
+      blinkOpen: 0.170000
+      autoBlink: true
+      autoBlinkMin: 2.500000
+      autoBlinkMax: !<float> 6.000000
+      talkShape: MOUTH OPEN
+      talkMin: 0.300000
+      talkMax: 0.750000
+      syllableMin: 0.150000
+      syllableMax: 0.300000
+      talkPause: 0.200000
+      testExpression: ""
+      tapTest: false
+      interactable: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"group_start", "label":"Animation"}'
+    - "// @input Component.AnimationPlayer animationPlayer {\"hint\":\"Animation Player of the model (on its 'Root Scene' object for a GLB)\"}"
+    - '// @input bool playOnStart = true {"hint":"Start a clip when the Lens starts"}'
+    - '// @input string startClip {"hint":"Name of the clip to start. Empty = the first clip of the Animation Player", "showIf":"playOnStart"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Expressions"}'
+    - '// @input Component.RenderMeshVisual[] meshVisuals = {} {"hint":"Meshes with blend shapes. Add every part that has them (body and eyes), so they change together"}'
+    - '// @input int clipExpressions = 1 {"hint":"Blend-shape keys inside the clip (the idle clip blinks and smiles by itself). From clip = play them; expressions set here still win while active. Script only = ignore them, the face changes only from this script", "widget":"combobox", "values":[{"label":"Script only", "value":0}, {"label":"From clip", "value":1}]}'
+    - '// @input float expressionFade = 0.2 {"hint":"Seconds to blend smoothly into an expression. 0 = instant change", "widget":"slider", "min":0, "max":1, "step":0.01}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Baked expressions"}'
+    - '// @input string[] bakedNames = {"ANNOYED","BLINK","DEVIL","HAPPY","LAUGH","MOUTH OPEN","OH"} {"hint":"Names of the baked expressions, in the same order as the meshes below. Empty = off"}'
+    - '// @input Component.RenderMeshVisual[] bakedBody = {} {"hint":"Baked body mesh of each expression (same order as the names)"}'
+    - '// @input Component.RenderMeshVisual[] bakedEyes = {} {"hint":"Baked eye mesh of each expression (same order as the names)"}'
+    - "// @input Component.Skin skin {\"hint\":\"Skin of the model (on 'Root Scene' for a GLB). The baked meshes are bound to it on start, so they follow the animation\"}"
+    - '// @input float bakedThreshold = 0.8 {"hint":"Above this weight the baked mesh replaces the blend shapes", "widget":"slider", "min":0, "max":1, "step":0.01}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Blink transition"}'
+    - '// @input bool blinkTransition = true {"hint":"On = changes into or out of the expressions below happen behind a blink. Off = they change in the open. From code: blinkTransition = true / false"}'
+    - '// @input string[] blinkExpressions = {"DEVIL"} {"hint":"Changing into or out of these expressions happens behind a blink. Empty = never", "showIf":"blinkTransition"}'
+    - '// @input string blinkShape = "BLINK" {"hint":"Blend shape that closes the eyes", "showIf":"blinkTransition"}'
+    - '// @input float blinkClose = 0.1 {"hint":"Seconds to close the eyes. 0.1 = like the blink in the idle clip", "widget":"slider", "min":0.02, "max":0.5, "step":0.01, "showIf":"blinkTransition"}'
+    - '// @input float blinkHold {"hint":"Seconds the eyes stay closed. 0 = like the idle clip (they open at once). The expression changes (and the eyes turn) at the moment they close", "widget":"slider", "min":0, "max":0.5, "step":0.01, "showIf":"blinkTransition"}'
+    - '// @input float blinkOpen = 0.17 {"hint":"Seconds to open the eyes. 0.17 = like the blink in the idle clip", "widget":"slider", "min":0.02, "max":0.5, "step":0.01, "showIf":"blinkTransition"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Auto blink"}'
+    - '// @input bool autoBlink = true {"hint":"On = the character blinks by itself while its face is neutral"}'
+    - '// @input float autoBlinkMin = 2.5 {"hint":"Shortest pause between blinks, seconds", "widget":"slider", "min":0.5, "max":10, "step":0.1, "showIf":"autoBlink"}'
+    - '// @input float autoBlinkMax = 6 {"hint":"Longest pause between blinks, seconds", "widget":"slider", "min":0.5, "max":15, "step":0.1, "showIf":"autoBlink"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Talking"}'
+    - '// @input string talkShape = "MOUTH OPEN" {"hint":"Blend shape that opens the mouth"}'
+    - '// @input float talkMin = 0.3 {"hint":"Weakest and strongest mouth opening of a syllable. Keep the strongest under Baked Threshold, or the baked mouth mesh flickers in and out", "widget":"slider", "min":0, "max":1, "step":0.01}'
+    - '// @input float talkMax = 0.75 {"widget":"slider", "min":0, "max":1, "step":0.01}'
+    - '// @input float syllableMin = 0.15 {"hint":"Seconds of one syllable (random between these two)", "widget":"slider", "min":0.05, "max":0.6, "step":0.01}'
+    - '// @input float syllableMax = 0.3 {"widget":"slider", "min":0.05, "max":0.6, "step":0.01}'
+    - '// @input float talkPause = 0.2 {"hint":"Chance (0..1) of a short closed-mouth pause after a syllable", "widget":"slider", "min":0, "max":1, "step":0.01}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Test"}'
+    - '// @input string testExpression {"hint":"Expression held from the start, to check it in the Preview. Neutral = none", "widget":"combobox", "values":[{"label":"Neutral", "value":""}, {"label":"ANNOYED", "value":"ANNOYED"}, {"label":"BLINK", "value":"BLINK"}, {"label":"DEVIL", "value":"DEVIL"}, {"label":"HAPPY", "value":"HAPPY"}, {"label":"LAUGH", "value":"LAUGH"}, {"label":"MOUTH OPEN", "value":"MOUTH OPEN"}, {"label":"OH", "value":"OH"}]}'
+    - '// @input bool tapTest {"hint":"On = a short tap (pinch without moving it) shows the next expression, one after another. Turn MoodController off while testing, it uses the same taps"}'
+    - '// @input AssignableType_1 interactable {"hint":"Interactable of the character, for the tap test", "showIf":"tapTest"}'
+    - '// @ui {"widget":"group_end"}'

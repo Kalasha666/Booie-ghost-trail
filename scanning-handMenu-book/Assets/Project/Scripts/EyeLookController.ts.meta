@@ -1,0 +1,77 @@
+- !<AssetImportMetadata/c4697691-c5e2-471b-96a4-1b523e5322fe>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 39c45272-55fa-4cfb-ba3a-5f91689ad517
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 39c45272-55fa-4cfb-ba3a-5f91689ad517
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> eb00725e-b51b-439c-973a-6098e018f4c0
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/eb00725e-b51b-439c-973a-6098e018f4c0>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: d5ae27b4-c9c8-4bf8-8c62-99cbd1daee72
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    expressions: false
+    eyeBones: false
+    faceForward: false
+    flipAxis: false
+    flipExpression: false
+    flipTime: false
+    followSpeed: false
+    lookAtCamera: false
+    maxAngle: false
+    target: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - eyeBones: !<reference.SceneObject[]>
+        []
+      target: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      lookAtCamera: true
+      maxAngle: !<float> 8.000000
+      followSpeed: !<float> 4.000000
+      faceForward: !<Vec3> {x: 0.000000, y: 0.000000, z: 1.000000}
+      expressions: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      flipExpression: DEVIL
+      flipTime: 0.250000
+      flipAxis: !<Vec3> {x: 1.000000, y: 0.000000, z: 0.000000}
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input SceneObject[] eyeBones = {} {"hint":"Eye bones (BN_EYE_L, BN_EYE_R)"}'
+    - '// @input SceneObject target {"hint":"The viewer: Camera Object"}'
+    - '// @input bool lookAtCamera = true {"hint":"Off = eyes stay still in the rest pose. On = they follow the viewer"}'
+    - '// @input float maxAngle = 8 {"hint":"Largest turn of the eyes away from straight ahead, degrees. Small keeps the gaze natural", "widget":"slider", "min":0, "max":30, "step":0.5, "showIf":"lookAtCamera"}'
+    - '// @input float followSpeed = 4 {"hint":"How quickly the eyes catch up with the viewer. Lower = softer", "widget":"slider", "min":0.5, "max":20, "step":0.5, "showIf":"lookAtCamera"}'
+    - '// @input vec3 faceForward = {0,0,1} {"hint":"Direction the face looks in rest pose, in the local space of this object (the character root). +Z for this model"}'
+    - '// @ui {"widget":"group_start", "label":"Flip eyes"}'
+    - '// @input AssignableType_1 expressions {"hint":"AnimationController of the character. Empty = eyes never flip"}'
+    - '// @input string flipExpression = "DEVIL" {"hint":"While this expression is on, the eyes turn around (red side)"}'
+    - '// @input float flipTime = 0.25 {"hint":"Seconds for the eyes to turn around when it is not hidden by a blink", "widget":"slider", "min":0, "max":1, "step":0.01}'
+    - '// @input vec3 flipAxis = {1,0,0} {"hint":"Axis the eyes turn around, in the local space of this object (the character root). +X = vertical flip (up/over), +Y = sideways"}'
+    - '// @ui {"widget":"group_end"}'

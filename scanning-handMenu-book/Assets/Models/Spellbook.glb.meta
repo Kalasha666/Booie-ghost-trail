@@ -1,0 +1,837 @@
+- !<AssetImportMetadata/1665d050-1b13-45c0-bdfe-9fc923d231b1>
+  ImportedAssetIds:
+    .hidden/Cover: !<reference> 44813ee0-1a54-42ff-99bf-be3758a305a8
+    091b088dd1d28e46: !<reference> 4076377f-0f49-46fb-8483-198ed36b24e9
+    16f3483f4c1b0d28: !<reference> ff28bb5a-2538-4f04-8c5e-54ba9d13e1db
+    1da4493107090d8a: !<reference> 16b7aeb6-713d-4d58-99d8-33fb136e9497
+    1dc5a1d71592ce9c: !<reference> c121c272-2fa4-463c-a1e6-3cdc870b89d3
+    1e867e192d89f950: !<reference> 122882d2-9d92-471f-abf5-a3d0d6e47bef
+    1f07b49932ee414e: !<reference> e7472e14-cb89-4b26-80a1-8b29bdf7b979
+    20b6c0bc1dda1c13: !<reference> 3313997a-9a85-4478-8668-657cfbf9e05a
+    21df3115d5bfabfa: !<reference> 5ac918a5-c7e2-4b7e-a8ae-3d795d767de0
+    24c0d91faba2ee72: !<reference> 8c5fbfa5-6cc7-4b27-9306-f80d158c4a6b
+    25bbfe221e0b86f3: !<reference> 373f5658-ecb3-45d6-a2fd-31f58dc1e3cb
+    26ba073d67b9d0dd: !<reference> 5b222c19-fe88-4593-96c4-902c6d1fe606
+    27893db78e7bb690: !<reference> 8684e01c-17ef-4f90-b643-f563e09798a2
+    2910e5b323805fcf: !<reference> 71a1a4b3-4503-4f7c-a010-dbb40cf4eb7d
+    32da729d5abb9360: !<reference> fceb5108-c499-4f7f-b7db-04fde1238268
+    3945048789f80418: !<reference> 99b50108-4ba0-484c-b74d-f729c0c2c81d
+    3d5ebbb0efcb38b1: !<reference> 1bd1ed82-f648-469b-a5da-d1762b328a04
+    426571623f1bfa56: !<reference> 488b38aa-7a1a-463f-b6e6-a28693b92fd3
+    434941155130f557: !<reference> 7df9db3c-7af0-486d-b140-ec91d93a62ab
+    4e1de54f87a5e5fb: !<reference> 95d09db0-0ea0-4ca2-aeae-c62119df520b
+    4e59c8304710b936: !<reference> 769c67cd-1e62-4f9b-8c55-d2fcd161d2df
+    544140f5ad0f6779: !<reference> 527c07cd-e3b9-4adf-bef0-a0ef477f1d2c
+    568c23ced25ebe13: !<reference> 9706c0d5-0759-445b-9614-23c81fe4bec3
+    5f42670807381287: !<reference> a9db1960-b075-4df7-989e-133674db47dc
+    66d68356be095b36: !<reference> e1467215-ed86-4014-bb24-a230231b4f52
+    68c1a5ede9c1c6ad: !<reference> 012fdb61-95b9-45d3-abdc-98499c147bc6
+    740118c63122ec72: !<reference> c9bcc9a2-371e-43fe-a2cb-1d9244e40647
+    7730661acd2fa238: !<reference> 3aca0fe4-cae0-4c3e-ac21-96844f45ea7b
+    7f3aac37aacc3f45: !<reference> 03a013e8-1d60-4428-88ed-e59f80c40aab
+    860cbd2abc2e746b: !<reference> 3d3b5618-add0-4fda-a0e5-6e62a5a90264
+    88ab437fd121cc69: !<reference> 613189ca-9bfb-4fd8-8ca8-1b37920c1a92
+    Animations/Open and Turn Two Pages: !<reference> 6ea0b902-0590-4714-8ab9-40b9f754adbe
+    Materials/Cover: !<reference> 0493357e-3d9f-4d0c-86eb-34668a3f364e
+    Materials/Cover|Cover|GraphPassInfo: !<reference> c5c3bcb5-51dd-4447-8b4c-92e38bdd8fa2
+    Materials/Pages: !<reference> 7abc5d61-c041-4e95-a031-e1e50b82e2b4
+    Materials/Pages|Pages|GraphPassInfo: !<reference> f11c4116-ea81-4111-9ffb-e100e65c5644
+    Meshes/Spellbook - skinned mesh: !<reference> 5ec2baca-eaaa-4139-9223-5dabd789386c
+    Meshes/Spellbook - skinned mesh1: !<reference> 407e4663-b65f-41e1-b715-a617be58b133
+    Scene: !<reference> 7e1739c4-1087-4ec6-90aa-1b3361a1e4df
+    Textures/Cover Base Color: !<reference> df4555fd-a84b-45cb-8470-5fb4334d3606
+    Textures/Cover Emission: !<reference> cd6f2a02-1382-4bb3-b65b-c6209ffee351
+    Textures/Cover Normal OpenGL: !<reference> 62f3250f-3b4e-4b57-a74f-8417329c3a86
+    Textures/Pages Base Color: !<reference> 3112da5c-39f5-469b-991d-88c2c7f5df13
+    Textures/Pages Normal OpenGL: !<reference> fa879319-6f9c-4caf-b75f-28b107293870
+    a33df6195ff2ac04: !<reference> aee42818-62eb-4d3e-9b41-f478bd1f3979
+    a63db59189e87b5d: !<reference> 75918cb2-f9cc-4f94-b249-65885770f5fe
+    afdf08a692adf7bb: !<reference> 91c60db1-3429-45b1-8aef-9ec16ebbd490
+    b2e936d9f6985bef: !<reference> 48e255e7-c312-4255-9164-55b5a6f2546c
+    c4ef693abd94001d: !<reference> 78acae87-ec7e-42cb-aae3-70c609a3ebc8
+    c8dcd234d477c53c: !<reference> 52246888-fcdb-4e48-9c1d-d636acd26066
+    dfdc275a0ed1fcba: !<reference> 9ffbc141-c4d2-4bc1-bb31-5bf1df108a3d
+    e10bad463f83dd6e: !<reference> c27579de-1738-4a9a-8823-7698fc6b9736
+    e582a3671fa7042f: !<reference> 0a9d20b8-ad16-4b46-89b3-e9801c78055d
+    e8ac49b9ff1ba5d3: !<reference> 3028217b-02bc-4c4a-ab1f-1c28ed6ebebf
+    e98f8cf6051f8130: !<reference> c9a02f1d-31f7-4442-861a-922794f3aabe
+    ee4f58f7bcadf5e2: !<reference> ba272e96-e4e3-4e22-9088-6057f8f393ba
+    f82911fe26c54130: !<reference> 1095800c-85de-47fc-aa16-ca030d1e1e6d
+    fae2a6330f05c70f: !<reference> a23f5377-c475-4f5c-bf0c-609f34c6da16
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 7e1739c4-1087-4ec6-90aa-1b3361a1e4df
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 1f5fbf23-074e-4523-8054-2853865c3596
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+      Performance Compression: !<PerformanceCompressionSettings>
+        Level: Medium
+        Mipmap: false
+    ExtensionMappings:
+      mesh: None Compression
+      png: Performance Compression
+      jpg: Performance Compression
+    Overrides:
+      {}
+- !<SceneObject/012fdb61-95b9-45d3-5423-67b663eb8439>
+  PrefabRemaps:
+    []
+  Name: Leaf 1 - 08
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.220000, y: -0.000000, z: 0.068100}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<Skin/03a013e8-1d60-4428-7712-1a607f3bf554>
+  PrefabRemaps:
+    []
+  Name: component_3
+  Enabled: true
+  skinBones:
+    BonePagesLeft1: !<reference> 71a1a4b3-4503-4f7c-5fef-244bf30b1482
+    BonePagesLeft2: !<reference> a23f5377-c475-4f5c-40f3-9f60cb3925e9
+    BonePagesRight1: !<reference> 769c67cd-1e62-4f9b-73aa-2d032e9e2d20
+    BonePagesRight2: !<reference> 3aca0fe4-cae0-4c3e-53de-697bb0ba1584
+    Book position: !<reference> 527c07cd-e3b9-4adf-410f-5f10b880e2d3
+    Dummy_All: !<reference> fceb5108-c499-4f7f-4824-fb021edc7d97
+    Leaf 1 - 01: !<reference> 91c60db1-3429-45b1-7510-613e91442b6f
+    Leaf 1 - 02: !<reference> ba272e96-e4e3-4e22-6f77-9fa8070c6c45
+    Leaf 1 - 03: !<reference> e7472e14-cb89-4b26-7f5e-74d642084686
+    Leaf 1 - 04: !<reference> c9a02f1d-31f7-4442-79e5-6dd86b0c5541
+    Leaf 1 - 05: !<reference> a9db1960-b075-4df7-6761-ecc98b24b823
+    Leaf 1 - 06: !<reference> 16b7aeb6-713d-4d58-6627-cc04ec916b68
+    Leaf 1 - 07: !<reference> 48e255e7-c312-4255-6e9b-aa4a590dab93
+    Leaf 1 - 08: !<reference> 012fdb61-95b9-45d3-5423-67b663eb8439
+    Leaf 1 - 09: !<reference> c9bcc9a2-371e-43fe-5d34-e26dbb1bf9b8
+    Leaf 1 - 10: !<reference> 3d3b5618-add0-4fda-5f1a-919d5a56fd9b
+    Leaf 1 - 11: !<reference> 9706c0d5-0759-445b-69eb-dc37e01b413c
+    Leaf 1 - 12: !<reference> 373f5658-ecb3-45d6-5d02-ce0a723e1c34
+    Leaf 1 - 13: !<reference> 3028217b-02bc-4c4a-54e0-e3d712914140
+    Leaf 1 - 14: !<reference> 0a9d20b8-ad16-4b46-764c-167fe387faa2
+    Leaf 2 - 01: !<reference> ff28bb5a-2538-4f04-73a1-ab4562ec1e24
+    Leaf 2 - 02: !<reference> 122882d2-9d92-471f-540a-5c2f291b8410
+    Leaf 2 - 03: !<reference> 8684e01c-17ef-4f90-49bc-0a9c1f68675d
+    Leaf 2 - 04: !<reference> c27579de-1738-4a9a-77dc-8967039468c9
+    Leaf 2 - 05: !<reference> 99b50108-4ba0-484c-48b2-08d63f3d37e2
+    Leaf 2 - 06: !<reference> 1095800c-85de-47fc-55e9-35fcf2e1e192
+    Leaf 2 - 07: !<reference> 52246888-fcdb-4e48-63e2-29c9532d9f99
+    Leaf 2 - 08: !<reference> 7df9db3c-7af0-486d-4ebf-136e26c59d54
+    Leaf 2 - 09: !<reference> 9ffbc141-c4d2-4bc1-44ce-a40e20ef75c2
+    Leaf 2 - 10: !<reference> 75918cb2-f9cc-4f94-4db6-9a77a88f0a01
+    Leaf 2 - 11: !<reference> 488b38aa-7a1a-463f-4919-5d796c46d02c
+    Leaf 2 - 12: !<reference> c121c272-2fa4-463c-5e19-c32378f4762c
+    Leaf 2 - 13: !<reference> 8c5fbfa5-6cc7-4b27-6cf9-07f2ea73b594
+    Leaf 2 - 14: !<reference> aee42818-62eb-4d3e-64be-0b8742e0c686
+    Page Turns - book follow: !<reference> 78acae87-ec7e-42cb-551c-8f39f65c1437
+    RootNode: !<reference> e1467215-ed86-4014-44db-5dcfdce4b0ad
+    Spellbook - skinned mesh: !<reference> 1bd1ed82-f648-469b-5a25-2e89d4cd75fb
+- !<SceneObject/0a9d20b8-ad16-4b46-764c-167fe387faa2>
+  PrefabRemaps:
+    []
+  Name: Leaf 1 - 14
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.427000, y: -0.000000, z: 0.068100}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/1095800c-85de-47fc-55e9-35fcf2e1e192>
+  PrefabRemaps:
+    []
+  Name: Leaf 2 - 06
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.150000, y: -0.000000, z: 0.067000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/122882d2-9d92-471f-540a-5c2f291b8410>
+  PrefabRemaps:
+    []
+  Name: Leaf 2 - 02
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.018900, y: -0.000000, z: 0.046400}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/16b7aeb6-713d-4d58-6627-cc04ec916b68>
+  PrefabRemaps:
+    []
+  Name: Leaf 1 - 06
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.150000, y: -0.000000, z: 0.068100}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/1bd1ed82-f648-469b-5a25-2e89d4cd75fb>
+  PrefabRemaps:
+    []
+  Name: Spellbook - skinned mesh
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 4076377f-0f49-46fb-7b7c-e6712c94db16
+    - !<own> 3313997a-9a85-4478-7997-9a8304061fa5
+- !<ObjectPrefabAssetData/1f5fbf23-074e-4523-8054-2853865c3596>
+  Prototype: !<ObjectOwner/8020f8da-9050-4b2f-a965-4bc830a225b0>
+    PackagePath: ""
+    objects:
+      - !<own> 5b222c19-fe88-4593-693b-6fd392e019f9
+- !<SceneObject/3028217b-02bc-4c4a-54e0-e3d712914140>
+  PrefabRemaps:
+    []
+  Name: Leaf 1 - 13
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.395000, y: -0.000000, z: 0.068100}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<RenderMeshVisual/3313997a-9a85-4478-7997-9a8304061fa5>
+  PrefabRemaps:
+    []
+  Name: Spellbook - skinned mesh
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0493357e-3d9f-4d0c-86eb-34668a3f364e
+  Mesh: !<reference> 407e4663-b65f-41e1-b715-a617be58b133
+  Skin: !<reference> 03a013e8-1d60-4428-7712-1a607f3bf554
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/373f5658-ecb3-45d6-5d02-ce0a723e1c34>
+  PrefabRemaps:
+    []
+  Name: Leaf 1 - 12
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.360000, y: -0.000000, z: 0.068100}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/3aca0fe4-cae0-4c3e-53de-697bb0ba1584>
+  PrefabRemaps:
+    []
+  Name: BonePagesRight2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.062730, y: -0.000000, z: -0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: -63.006050}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/3d3b5618-add0-4fda-5f1a-919d5a56fd9b>
+  PrefabRemaps:
+    []
+  Name: Leaf 1 - 10
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.290000, y: -0.000000, z: 0.068100}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<RenderMeshVisual/4076377f-0f49-46fb-7b7c-e6712c94db16>
+  PrefabRemaps:
+    []
+  Name: Spellbook - skinned mesh
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 7abc5d61-c041-4e95-a031-e1e50b82e2b4
+  Mesh: !<reference> 5ec2baca-eaaa-4139-9223-5dabd789386c
+  Skin: !<reference> 03a013e8-1d60-4428-7712-1a607f3bf554
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/488b38aa-7a1a-463f-4919-5d796c46d02c>
+  PrefabRemaps:
+    []
+  Name: Leaf 2 - 11
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.325000, y: -0.000000, z: 0.067000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/48e255e7-c312-4255-6e9b-aa4a590dab93>
+  PrefabRemaps:
+    []
+  Name: Leaf 1 - 07
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.185000, y: -0.000000, z: 0.068100}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/52246888-fcdb-4e48-63e2-29c9532d9f99>
+  PrefabRemaps:
+    []
+  Name: Leaf 2 - 07
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.185000, y: -0.000000, z: 0.067000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/527c07cd-e3b9-4adf-410f-5f10b880e2d3>
+  PrefabRemaps:
+    []
+  Name: Book position
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.184107, y: 0.000000, z: 0.000000}
+    Rotation: {x: -90.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> fceb5108-c499-4f7f-4824-fb021edc7d97
+    - !<own> 78acae87-ec7e-42cb-551c-8f39f65c1437
+    - !<own> 1bd1ed82-f648-469b-5a25-2e89d4cd75fb
+  Components:
+    []
+- !<SceneObject/5ac918a5-c7e2-4b7e-5751-c286a289821f>
+  PrefabRemaps:
+    []
+  Name: Root Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> e1467215-ed86-4014-44db-5dcfdce4b0ad
+  Components:
+    - !<own> 95d09db0-0ea0-4ca2-5151-39dee620adf4
+    - !<own> 03a013e8-1d60-4428-7712-1a607f3bf554
+- !<SceneObject/5b222c19-fe88-4593-693b-6fd392e019f9>
+  PrefabRemaps:
+    []
+  Name: Spellbook
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 613189ca-9bfb-4fd8-7357-e4c86df3e56d
+  Components:
+    []
+- !<SceneObject/613189ca-9bfb-4fd8-7357-e4c86df3e56d>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 5ac918a5-c7e2-4b7e-5751-c286a289821f
+  Components:
+    []
+- !<SceneObject/71a1a4b3-4503-4f7c-5fef-244bf30b1482>
+  PrefabRemaps:
+    []
+  Name: BonePagesLeft1
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000086, y: -0.020188, z: 0.000000}
+    Rotation: {x: -0.000000, y: 0.000000, z: 27.841625}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a23f5377-c475-4f5c-40f3-9f60cb3925e9
+  Components:
+    []
+- !<SceneObject/75918cb2-f9cc-4f94-4db6-9a77a88f0a01>
+  PrefabRemaps:
+    []
+  Name: Leaf 2 - 10
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.290000, y: -0.000000, z: 0.067000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/769c67cd-1e62-4f9b-73aa-2d032e9e2d20>
+  PrefabRemaps:
+    []
+  Name: BonePagesRight1
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000086, y: -0.020188, z: 0.000000}
+    Rotation: {x: 0.000037, y: 0.000000, z: 152.158371}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 3aca0fe4-cae0-4c3e-53de-697bb0ba1584
+  Components:
+    []
+- !<SceneObject/78acae87-ec7e-42cb-551c-8f39f65c1437>
+  PrefabRemaps:
+    []
+  Name: Page Turns - book follow
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.012691, y: -0.000000, z: -0.010382}
+    Rotation: {x: -0.000000, y: 7.820297, z: -0.000026}
+    Scale: {x: 0.913243, y: 1.000000, z: 0.998878}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 91c60db1-3429-45b1-7510-613e91442b6f
+    - !<own> ba272e96-e4e3-4e22-6f77-9fa8070c6c45
+    - !<own> e7472e14-cb89-4b26-7f5e-74d642084686
+    - !<own> c9a02f1d-31f7-4442-79e5-6dd86b0c5541
+    - !<own> a9db1960-b075-4df7-6761-ecc98b24b823
+    - !<own> 16b7aeb6-713d-4d58-6627-cc04ec916b68
+    - !<own> 48e255e7-c312-4255-6e9b-aa4a590dab93
+    - !<own> 012fdb61-95b9-45d3-5423-67b663eb8439
+    - !<own> c9bcc9a2-371e-43fe-5d34-e26dbb1bf9b8
+    - !<own> 3d3b5618-add0-4fda-5f1a-919d5a56fd9b
+    - !<own> 9706c0d5-0759-445b-69eb-dc37e01b413c
+    - !<own> 373f5658-ecb3-45d6-5d02-ce0a723e1c34
+    - !<own> 3028217b-02bc-4c4a-54e0-e3d712914140
+    - !<own> 0a9d20b8-ad16-4b46-764c-167fe387faa2
+    - !<own> ff28bb5a-2538-4f04-73a1-ab4562ec1e24
+    - !<own> 122882d2-9d92-471f-540a-5c2f291b8410
+    - !<own> 8684e01c-17ef-4f90-49bc-0a9c1f68675d
+    - !<own> c27579de-1738-4a9a-77dc-8967039468c9
+    - !<own> 99b50108-4ba0-484c-48b2-08d63f3d37e2
+    - !<own> 1095800c-85de-47fc-55e9-35fcf2e1e192
+    - !<own> 52246888-fcdb-4e48-63e2-29c9532d9f99
+    - !<own> 7df9db3c-7af0-486d-4ebf-136e26c59d54
+    - !<own> 9ffbc141-c4d2-4bc1-44ce-a40e20ef75c2
+    - !<own> 75918cb2-f9cc-4f94-4db6-9a77a88f0a01
+    - !<own> 488b38aa-7a1a-463f-4919-5d796c46d02c
+    - !<own> c121c272-2fa4-463c-5e19-c32378f4762c
+    - !<own> 8c5fbfa5-6cc7-4b27-6cf9-07f2ea73b594
+    - !<own> aee42818-62eb-4d3e-64be-0b8742e0c686
+  Components:
+    []
+- !<SceneObject/7df9db3c-7af0-486d-4ebf-136e26c59d54>
+  PrefabRemaps:
+    []
+  Name: Leaf 2 - 08
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.220000, y: -0.000000, z: 0.067000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/8684e01c-17ef-4f90-49bc-0a9c1f68675d>
+  PrefabRemaps:
+    []
+  Name: Leaf 2 - 03
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.046500, y: -0.000000, z: 0.062720}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/8c5fbfa5-6cc7-4b27-6cf9-07f2ea73b594>
+  PrefabRemaps:
+    []
+  Name: Leaf 2 - 13
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.395000, y: -0.000000, z: 0.067000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/91c60db1-3429-45b1-7510-613e91442b6f>
+  PrefabRemaps:
+    []
+  Name: Leaf 1 - 01
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: -0.000000, z: 0.017940}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<AnimationPlayer/95d09db0-0ea0-4ca2-5151-39dee620adf4>
+  PrefabRemaps:
+    []
+  Name: component_2
+  Enabled: true
+  Autoplay: true
+  ClipRangeType: Frames
+  AnimationClips:
+    - !<AnimationClip>
+      AnimationAsset: !<reference> 6ea0b902-0590-4714-8ab9-40b9f754adbe
+      Name: Open and Turn Two Pages
+      Weight: 1.000000
+      PlaybackSpeed: 1.000000
+      Begin: 0.000000
+      End: 2.533333
+      Offset: 0.000000
+      Reversed: false
+      Disabled: false
+      BlendMode: Default
+      ScaleMode: Multiply
+      PlaybackMode: Loop
+- !<SceneObject/9706c0d5-0759-445b-69eb-dc37e01b413c>
+  PrefabRemaps:
+    []
+  Name: Leaf 1 - 11
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.325000, y: -0.000000, z: 0.068100}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/99b50108-4ba0-484c-48b2-08d63f3d37e2>
+  PrefabRemaps:
+    []
+  Name: Leaf 2 - 05
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.115000, y: -0.000000, z: 0.067000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/9ffbc141-c4d2-4bc1-44ce-a40e20ef75c2>
+  PrefabRemaps:
+    []
+  Name: Leaf 2 - 09
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.255000, y: -0.000000, z: 0.067000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/a23f5377-c475-4f5c-40f3-9f60cb3925e9>
+  PrefabRemaps:
+    []
+  Name: BonePagesLeft2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.062730, y: -0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 63.006058}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/a9db1960-b075-4df7-6761-ecc98b24b823>
+  PrefabRemaps:
+    []
+  Name: Leaf 1 - 05
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.115000, y: -0.000000, z: 0.068100}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/aee42818-62eb-4d3e-64be-0b8742e0c686>
+  PrefabRemaps:
+    []
+  Name: Leaf 2 - 14
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.427000, y: -0.000000, z: 0.067000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/ba272e96-e4e3-4e22-6f77-9fa8070c6c45>
+  PrefabRemaps:
+    []
+  Name: Leaf 1 - 02
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.018900, y: -0.000000, z: 0.047500}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/c121c272-2fa4-463c-5e19-c32378f4762c>
+  PrefabRemaps:
+    []
+  Name: Leaf 2 - 12
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.360000, y: -0.000000, z: 0.067000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/c27579de-1738-4a9a-77dc-8967039468c9>
+  PrefabRemaps:
+    []
+  Name: Leaf 2 - 04
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.079300, y: -0.000000, z: 0.067000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/c9a02f1d-31f7-4442-79e5-6dd86b0c5541>
+  PrefabRemaps:
+    []
+  Name: Leaf 1 - 04
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.079300, y: -0.000000, z: 0.068100}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/c9bcc9a2-371e-43fe-5d34-e26dbb1bf9b8>
+  PrefabRemaps:
+    []
+  Name: Leaf 1 - 09
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.255000, y: -0.000000, z: 0.068100}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/e1467215-ed86-4014-44db-5dcfdce4b0ad>
+  PrefabRemaps:
+    []
+  Name: RootNode
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 527c07cd-e3b9-4adf-410f-5f10b880e2d3
+  Components:
+    []
+- !<SceneObject/e7472e14-cb89-4b26-7f5e-74d642084686>
+  PrefabRemaps:
+    []
+  Name: Leaf 1 - 03
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.046500, y: -0.000000, z: 0.063820}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/fceb5108-c499-4f7f-4824-fb021edc7d97>
+  PrefabRemaps:
+    []
+  Name: Dummy_All
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 90.000000, y: 90.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 71a1a4b3-4503-4f7c-5fef-244bf30b1482
+    - !<own> 769c67cd-1e62-4f9b-73aa-2d032e9e2d20
+  Components:
+    []
+- !<SceneObject/ff28bb5a-2538-4f04-73a1-ab4562ec1e24>
+  PrefabRemaps:
+    []
+  Name: Leaf 2 - 01
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: -0.000000, z: 0.016840}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []

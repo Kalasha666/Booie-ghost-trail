@@ -1,0 +1,63 @@
+- !<AssetImportMetadata/ee06cd45-f99b-4487-bd6a-c412bf1634b6>
+  ImportedAssetIds:
+    VFXGraph: !<reference> 269c4959-d81a-479e-96d9-8b9fa63f8151
+  ImporterName: VFXAssetImporter
+  PrimaryAsset: !<reference> 269c4959-d81a-479e-96d9-8b9fa63f8151
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    VFXGraph: !<own> aa914abe-83ed-4043-9de4-af1e45be41f7
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<VFXAssetData/aa914abe-83ed-4043-9de4-af1e45be41f7>
+  SystemPassProperties:
+    0: !<VFXSystemPassProperties>
+      PassPropertiesMap:
+        feedback_0: !<VFXPassProperties>
+          PropertyMap:
+            {}
+          Defines:
+            []
+          Mesh: !<reference> 00000000-0000-0000-0000-000000000000
+        render_0_0: !<VFXPassProperties>
+          PropertyMap:
+            baseTex:
+              typeIdx: 9
+              value:
+                id: ddcb4444-8a45-49fb-b291-10a1010207cf
+                sampler:
+                  filteringMode: Bilinear
+                  wrapModeU: ClampToEdge
+                  wrapModeV: ClampToEdge
+                  wrapModeW: ClampToEdge
+                  borderColor: {x: 0.000000, y: 0.000000, z: 0.000000, w: 0.000000}
+                  mipmaps: false
+                type: Texture2D
+          Defines:
+            []
+          Mesh: !<reference> 00000000-0000-0000-0000-000000000000
+        simulate_0: !<VFXPassProperties>
+          PropertyMap:
+            spawnRate:
+              typeIdx: 1
+              value: 24.000000
+            area:
+              typeIdx: 1
+              value: 40.000000
+            height:
+              typeIdx: 1
+              value: 60.000000
+            flakeSizeMin:
+              typeIdx: 1
+              value: 2.500000
+            flakeSizeMax:
+              typeIdx: 1
+              value: 3.500000
+          Defines:
+            []
+          Mesh: !<reference> 00000000-0000-0000-0000-000000000000

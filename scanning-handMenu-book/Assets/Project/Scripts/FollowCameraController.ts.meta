@@ -1,0 +1,74 @@
+- !<AssetImportMetadata/2cc4c1b8-85a4-42d4-89c9-3b4ecaa5f2fc>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 67a851cc-1e0c-41bb-bb53-2fc00d712803
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 67a851cc-1e0c-41bb-bb53-2fc00d712803
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 6b8b3375-0390-4c67-b477-b49a1ffe4a29
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/6b8b3375-0390-4c67-b477-b49a1ffe4a29>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: c18ddead-9889-455d-98dd-52235639b798
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    easeTime: false
+    followCamera: false
+    keepAway: false
+    manipulation: false
+    maxDistance: false
+    maxSpeed: false
+    minDistance: false
+    resumeDelay: false
+    target: false
+    throwController: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - target: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      followCamera: true
+      maxDistance: !<float> 150.000000
+      keepAway: true
+      minDistance: !<float> 60.000000
+      maxSpeed: !<float> 60.000000
+      easeTime: 0.600000
+      manipulation: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      throwController: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      resumeDelay: !<float> 1.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input SceneObject target {"hint":"The viewer: Camera Object"}'
+    - '// @input bool followCamera = true {"hint":"Off = the character stays where it is"}'
+    - '// @input float maxDistance = 150 {"hint":"Farthest the character stays from the viewer (cm, along the floor). Further = it floats after them, up to this distance", "widget":"slider", "min":30, "max":1000, "step":5}'
+    - '// @input bool keepAway = true {"hint":"On = when the viewer comes closer than Min Distance, the character floats back"}'
+    - '// @input float minDistance = 60 {"hint":"Closest the character lets the viewer come (cm, along the floor). Closer = it floats back, to this distance. Keep it smaller than Max Distance", "widget":"slider", "min":10, "max":300, "step":5, "showIf":"keepAway"}'
+    - '// @input float maxSpeed = 60 {"hint":"Top speed of the float, cm per second", "widget":"slider", "min":10, "max":300, "step":5}'
+    - '// @input float easeTime = 0.6 {"hint":"Seconds to reach top speed and to slow down. Higher = softer start and stop", "widget":"slider", "min":0.05, "max":3, "step":0.05}'
+    - '// @input AssignableType_1 manipulation {"hint":"InteractableManipulation of the character: no following while it is held. Empty = ignore"}'
+    - '// @input AssignableType_2 throwController {"hint":"ThrowController of the character: no following while it glides after a throw. Empty = ignore"}'
+    - '// @input float resumeDelay = 1 {"hint":"Seconds to wait after the character is let go before it may follow again", "widget":"slider", "min":0, "max":5, "step":0.1}'

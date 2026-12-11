@@ -1,0 +1,166 @@
+- !<AssetImportMetadata/cb16d4f7-e889-4c3d-8c5b-807bc9fa53b8>
+  ImportedAssetIds:
+    .hidden/Snap Spellbook: !<reference> bbea4195-66a5-41ee-a2c7-c081341d12e4
+    26ba073d67b9d0dd: !<reference> db0ab3c6-19b5-4a6a-83ff-60a09f1b0ff0
+    71b45a7bac449ba0: !<reference> a90d94d7-adbd-40a4-be4c-29ada33cbb51
+    88ab437fd121cc69: !<reference> e2be6c9f-a522-4251-8817-0498052135ca
+    988b42430f6de172: !<reference> 7abf2514-b062-4d95-a8a6-5628e5f3c85d
+    Animations/Open Book — original helper: !<reference> 0a04dbeb-11b8-461e-8f75-bb3229498aae
+    Materials/Snap Spellbook: !<reference> 2b4a97a0-381d-4a7f-8eff-e6c5c0528f43
+    Materials/Snap Spellbook|Snap Spellbook|GraphPassInfo: !<reference> eda86e5c-09d3-4c7f-829e-b0d08d25d370
+    Meshes/Original weighted BookCover: !<reference> 58899393-87a8-4c1c-83c7-e0738dd16460
+    Scene: !<reference> 312f549f-c5b1-4da4-8af7-5b689ca9d21c
+    Textures/Book - Base Color: !<reference> 3d140cac-17ea-4dca-93f0-e589cea6f5f7
+    Textures/Book - Ghost Emission: !<reference> b0554b95-7bf5-400b-84ed-b2530e0aa040
+    Textures/Book - Normal OpenGL: !<reference> d90ab345-e1f2-4a23-90ed-1456af0ec90c
+    a5070cdc25474fa0: !<reference> e051473d-bfe9-4fdc-a7be-f9af15a5ef90
+    e7f25dc18496c45f: !<reference> 663ea2b9-57af-4432-bc0e-892329adcd3c
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 312f549f-c5b1-4da4-8af7-5b689ca9d21c
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 42a7c38d-8408-4a5c-b01b-04fd6a2ee01b
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+      Performance Compression: !<PerformanceCompressionSettings>
+        Level: Medium
+        Mipmap: false
+    ExtensionMappings:
+      mesh: None Compression
+      png: Performance Compression
+    Overrides:
+      {}
+- !<ObjectPrefabAssetData/42a7c38d-8408-4a5c-b01b-04fd6a2ee01b>
+  Prototype: !<ObjectOwner/4629a06a-e95b-45e5-aa60-7b6c23281c9e>
+    PackagePath: ""
+    objects:
+      - !<own> db0ab3c6-19b5-4a6a-7c00-9f5f60e4f00f
+- !<RenderMeshVisual/663ea2b9-57af-4432-43f1-76dcd65232c3>
+  PrefabRemaps:
+    []
+  Name: Original weighted BookCover
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 2b4a97a0-381d-4a7f-8eff-e6c5c0528f43
+  Mesh: !<reference> 58899393-87a8-4c1c-83c7-e0738dd16460
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    Opening Frame 8: 0.000000
+    Opening Frame 6: 0.000000
+    Opening Frame 4: 0.000000
+    Opening Frame 2: 0.000000
+    Opening Frame 16: 0.000000
+    Opening Frame 14: 0.000000
+    Opening Frame 12: 0.000000
+    Opening Frame 10: 0.000000
+    Opening Frame 19: 0.000000
+- !<AnimationPlayer/7abf2514-b062-4d95-5759-a9d71a0c37a2>
+  PrefabRemaps:
+    []
+  Name: component_1
+  Enabled: true
+  Autoplay: true
+  ClipRangeType: Frames
+  AnimationClips:
+    - !<AnimationClip>
+      AnimationAsset: !<reference> 0a04dbeb-11b8-461e-8f75-bb3229498aae
+      Name: Open Book — original helper
+      Weight: 1.000000
+      PlaybackSpeed: 1.000000
+      Begin: 0.000000
+      End: 0.791667
+      Offset: 0.000000
+      Reversed: false
+      Disabled: false
+      BlendMode: Default
+      ScaleMode: Multiply
+      PlaybackMode: Loop
+- !<SceneObject/a90d94d7-adbd-40a4-41b3-d6525cc344ae>
+  PrefabRemaps:
+    []
+  Name: Book position — authored motion baked
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 663ea2b9-57af-4432-43f1-76dcd65232c3
+- !<SceneObject/db0ab3c6-19b5-4a6a-7c00-9f5f60e4f00f>
+  PrefabRemaps:
+    []
+  Name: Spellbook Authored Opening
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> e2be6c9f-a522-4251-77e8-fb67fadeca35
+  Components:
+    []
+- !<SceneObject/e051473d-bfe9-4fdc-5841-0650ea5a106f>
+  PrefabRemaps:
+    []
+  Name: Spellbook
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a90d94d7-adbd-40a4-41b3-d6525cc344ae
+  Components:
+    - !<own> 7abf2514-b062-4d95-5759-a9d71a0c37a2
+- !<SceneObject/e2be6c9f-a522-4251-77e8-fb67fadeca35>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> e051473d-bfe9-4fdc-5841-0650ea5a106f
+  Components:
+    []

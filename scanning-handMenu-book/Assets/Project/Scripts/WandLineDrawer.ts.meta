@@ -1,0 +1,80 @@
+- !<AssetImportMetadata/88e8d0d4-648d-4668-9c31-9327a72526cd>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 09413a76-ead6-4552-a4aa-f07ca79cea3b
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 09413a76-ead6-4552-a4aa-f07ca79cea3b
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 68237122-72c6-4040-ba5e-e8e27ada9448
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/68237122-72c6-4040-ba5e-e8e27ada9448>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 2cbd8872-677e-437c-81d6-7b2f1a2b0b63
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    fadeMode: false
+    fadeTime: false
+    headColor: false
+    interactable: false
+    keepTime: false
+    lifeTime: false
+    material: false
+    minStep: false
+    subdivisions: false
+    tailColor: false
+    tip: false
+    width: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - interactable: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      tip: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      material: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      fadeMode: !<float> 0.000000
+      keepTime: !<float> 0.000000
+      lifeTime: !<float> 6.000000
+      fadeTime: !<float> 2.000000
+      width: 0.800000
+      minStep: 0.300000
+      subdivisions: !<float> 6.000000
+      headColor: !<Vec3> {x: 0.750000, y: 0.950000, z: 1.000000}
+      tailColor: !<Vec3> {x: 0.700000, y: 0.350000, z: 1.000000}
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input AssignableType_1 interactable {"hint":"Optional. Interactable on the wand: the line is drawn while it is held"}'
+    - '// @input SceneObject tip {"hint":"Object at the wand tip; the line starts here"}'
+    - '// @input Asset.Material material {"hint":"Unlit material with Vertex Color = Base Color, blend Add, two-sided"}'
+    - '// @input float fadeMode {"hint":"After release: the stroke stays while drawing and fades after it ends.\nPer point: every point fades lifeTime seconds after it was drawn.", "widget":"combobox", "values":[{"label":"After release", "value":0}, {"label":"Per point", "value":1}]}'
+    - '// @input float keepTime {"hint":"After release: how long the finished stroke stays fully visible before fading, seconds"}'
+    - '// @input float lifeTime = 6 {"hint":"Per point: how long a piece of line stays visible in total, seconds.\nBoth modes: time of the head -> tail colour gradient."}'
+    - '// @input float fadeTime = 2 {"hint":"How long the line takes to thin out and fade away, seconds"}'
+    - '// @input float width = 0.8 {"hint":"Line width at the fresh end, cm"}'
+    - '// @input float minStep = 0.3 {"hint":"New point is added after the tip moves this far, cm"}'
+    - '// @input float subdivisions = 6 {"hint":"Extra vertices inserted between two recorded points along a smooth curve (0 = off)"}'
+    - '// @input vec3 headColor = {0.75,0.95,1} {"widget":"color"}'
+    - '// @input vec3 tailColor = {0.7,0.35,1} {"widget":"color"}'

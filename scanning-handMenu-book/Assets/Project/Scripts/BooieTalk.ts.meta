@@ -1,0 +1,59 @@
+- !<AssetImportMetadata/b69a52d1-40f8-4f3b-b4bb-22d2ce487c3b>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> ae6ccf6f-f9bf-42c6-873a-349573392968
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> ae6ccf6f-f9bf-42c6-873a-349573392968
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> a76828a2-2ead-4d2b-af93-63d5279a58a8
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/a76828a2-2ead-4d2b-af93-63d5279a58a8>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 91be3639-4455-48d2-ba4f-bc472665251d
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    animation: false
+    animator: false
+    audioManager: false
+    quietCues: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - animation: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      animator: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      audioManager: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      quietCues: !<string[]>
+        - IDLE
+        - ANIM_01_APPEARANCE
+        - ANIM_03_HAPPY_REACTION
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input AssignableType_1 animation {"hint":"AnimationController of Booie: moves the mouth (its Talking group sets how)"}'
+    - '// @input AssignableType_2 animator {"hint":"GhostAnimator of Booie: tells which cue plays"}'
+    - "// @input Component.ScriptComponent audioManager {\"hint\":\"AudioManager (object 'Audio'): Booie talks while it plays speech. Empty = never talks\"}"
+    - '// @input string[] quietCues = {"IDLE","ANIM_01_APPEARANCE","ANIM_03_HAPPY_REACTION"} {"hint":"Cues without talking keys in the clip: the mouth moves only during these"}'

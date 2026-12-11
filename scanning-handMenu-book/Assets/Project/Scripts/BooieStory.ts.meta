@@ -1,0 +1,93 @@
+- !<AssetImportMetadata/1efe81d4-49a3-4a97-b22f-25309c22615b>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> df43b0cb-c658-49e6-8af6-9401809184de
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> df43b0cb-c658-49e6-8af6-9401809184de
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> dc254d18-ab21-44d5-80dc-ebe23ced318d
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/dc254d18-ab21-44d5-80dc-ebe23ced318d>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 6034af5d-1be2-4e72-8797-93398dd7a4fa
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    animator: false
+    appearDistance: false
+    appearHeight: false
+    autoStart: false
+    body: false
+    camera: false
+    hasGift: false
+    hasLogo: false
+    hasVoiceInput: false
+    log: false
+    reofferDelay: false
+    scanRepeat: false
+    simulate: false
+    simulateDelay: false
+    starFrame: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - animator: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      autoStart: false
+      body: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      camera: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      appearDistance: !<float> 60.000000
+      appearHeight: !<float> -15.000000
+      starFrame: !<float> 1380.000000
+      reofferDelay: !<float> 5.000000
+      scanRepeat: !<float> 6.000000
+      hasLogo: false
+      hasVoiceInput: false
+      hasGift: false
+      simulate: false
+      simulateDelay: !<float> 2.000000
+      log: true
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input AssignableType_1 animator {"hint":"GhostAnimator of Booie"}'
+    - '// @input bool autoStart {"hint":"Start the story (step 01, waiting for the logo) when the lens starts. Off = call start()"}'
+    - "// @input SceneObject body {\"hint\":\"Booie's visible body: hidden until the logo is pushed. Empty = always visible\"}"
+    - '// @input SceneObject camera {"hint":"The viewer: Camera Object. Booie appears in front of it. Empty = he appears where he is"}'
+    - '// @input float appearDistance = 60 {"hint":"How far in front of the viewer Booie appears, cm (along the floor)", "widget":"slider", "min":20, "max":200, "step":5}'
+    - "// @input float appearHeight = -15 {\"hint\":\"Height of Booie's pivot against the viewer's eyes when he appears, cm. Negative = lower\", \"widget\":\"slider\", \"min\":-100, \"max\":50, \"step\":5}"
+    - '// @input float starFrame = 1380 {"hint":"Frame of ANIM_10 where Booie touches the star (STAR_TOUCH, step 11)", "widget":"slider", "min":1255, "max":1420, "step":1}'
+    - '// @input float reofferDelay = 5 {"hint":"Seconds after the world transition before Booie offers the toys again (step 12)", "widget":"slider", "min":0, "max":20, "step":0.5}'
+    - '// @input float scanRepeat = 6 {"hint":"While waiting for the scan, ANIM_04 plays again (without a voice line) after this many seconds of Idle. 0 = once", "widget":"slider", "min":0, "max":30, "step":0.5}'
+    - '// @ui {"widget":"group_start", "label":"Features"}'
+    - '// @input bool hasLogo {"hint":"A logo calls logoPushed(). Off: Booie appears (ANIM_01) as soon as the story starts"}'
+    - '// @input bool hasVoiceInput {"hint":"Voice input calls nameDetected(). Off: steps 02-03 (introduction, happy reaction) are skipped"}'
+    - '// @input bool hasGift {"hint":"A gift calls giftGrabbed() and giftLanded(). Off: steps 05-06 are skipped, after the scan Booie waits for treeGrown()"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Test"}'
+    - '// @input bool simulate {"hint":"Start the story on launch and fire every trigger by itself, Simulate Delay seconds after it is awaited; all steps play, Features are ignored"}'
+    - '// @input float simulateDelay = 2 {"widget":"slider", "min":0.5, "max":10, "step":0.5}'
+    - '// @input bool log = true {"hint":"Print steps, sounds and moments to the Logger"}'
+    - '// @ui {"widget":"group_end"}'

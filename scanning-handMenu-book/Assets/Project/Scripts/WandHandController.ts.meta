@@ -1,0 +1,119 @@
+- !<AssetImportMetadata/591afe91-d733-4417-8d9f-d6309da2e853>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 426bf14f-d025-413a-bce8-b9bad8dc4082
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 426bf14f-d025-413a-bce8-b9bad8dc4082
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> fba0aebc-5d1e-4ac9-9bc0-09166dc21565
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/fba0aebc-5d1e-4ac9-9bc0-09166dc21565>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 238d0e9c-f88d-4d1f-8b2a-b24544b7b84c
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    drawTrigger: false
+    drawer: false
+    fistTilt: false
+    followSpeed: false
+    gripOffset: false
+    gripShift: false
+    gripStyle: false
+    handType: false
+    hoverBob: false
+    hoverSpin: false
+    interactable: false
+    manipulation: false
+    mode: false
+    pickupRadius: false
+    pullTime: false
+    regrabDelay: false
+    startSpeed: false
+    stillTime: false
+    stopSpeed: false
+    throwBoost: false
+    throwDrag: false
+    throwEnabled: false
+    throwSpeed: false
+    throwSpin: false
+    tipAxis: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - handType: right
+      mode: !<float> 1.000000
+      pickupRadius: !<float> 12.000000
+      pullTime: 0.400000
+      gripStyle: !<float> 0.000000
+      fistTilt: !<float> 40.000000
+      drawTrigger: !<float> 0.000000
+      startSpeed: !<float> 35.000000
+      stopSpeed: !<float> 12.000000
+      stillTime: 0.300000
+      throwEnabled: true
+      throwSpeed: !<float> 120.000000
+      throwBoost: 1.500000
+      throwDrag: !<float> 3.000000
+      throwSpin: 1.500000
+      regrabDelay: !<float> 1.000000
+      hoverBob: !<float> 1.000000
+      hoverSpin: !<float> 15.000000
+      drawer: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      interactable: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      manipulation: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+      tipAxis: !<Vec3> {x: 1.000000, y: 0.000000, z: 0.000000}
+      gripOffset: !<float> 6.000000
+      gripShift: !<Vec3> {x: 0.000000, y: 0.000000, z: 0.000000}
+      followSpeed: !<float> 25.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input string handType = "right" {"hint":"Which hand holds the wand", "widget":"combobox", "values":[{"label":"Right", "value":"right"}, {"label":"Left", "value":"left"}]}'
+    - '// @input float mode = 1 {"hint":"Always in hand: the wand flies into the hand as soon as it is tracked.\nPick up first: bring the hand to the wand or pinch it with the hand ray, then it stays in the hand.", "widget":"combobox", "values":[{"label":"Always in hand", "value":0}, {"label":"Pick up first", "value":1}]}'
+    - '// @input float pickupRadius = 12 {"hint":"Pick up first: the wand is picked up when the hand is this close to it, cm"}'
+    - '// @input float pullTime = 0.4 {"hint":"Seconds the wand takes to fly into the hand from far away (0 = jump at once)"}'
+    - '// @input float gripStyle {"hint":"How the wand sits in the hand", "widget":"combobox", "values":[{"label":"Fist", "value":0}, {"label":"Pinch (pen)", "value":1}]}'
+    - '// @input float fistTilt = 40 {"hint":"Fist: angle between the knuckle line and the wand, tilting it forward, degrees"}'
+    - '// @input float drawTrigger {"hint":"Motion: the trail appears when the wand moves fast.\nPinch: the trail is drawn while thumb and index are pinched.", "widget":"combobox", "values":[{"label":"Motion", "value":0}, {"label":"Pinch", "value":1}]}'
+    - '// @input float startSpeed = 35 {"hint":"Motion: the stroke starts when the tip moves faster than this, cm/s"}'
+    - '// @input float stopSpeed = 12 {"hint":"Motion: the stroke ends when the tip is slower than this..."}'
+    - '// @input float stillTime = 0.3 {"hint":"...for this long, seconds"}'
+    - '// @input bool throwEnabled = true {"hint":"Open the hand and swing it to throw the wand away; it then hovers in the air"}'
+    - '// @input float throwSpeed = 120 {"hint":"The swing of the open hand must be faster than this, cm/s", "showIf":"throwEnabled"}'
+    - '// @input float throwBoost = 1.5 {"hint":"Wand speed = hand speed x this", "showIf":"throwEnabled"}'
+    - '// @input float throwDrag = 3 {"hint":"How fast the flying wand slows down (higher = stops sooner; distance ~ speed / drag)", "showIf":"throwEnabled"}'
+    - '// @input float throwSpin = 1.5 {"hint":"Spin while flying, degrees per cm/s of throw speed", "showIf":"throwEnabled"}'
+    - '// @input float regrabDelay = 1 {"hint":"After a throw the hand cannot pick the wand up by proximity for this long, seconds (the ray still works)", "showIf":"throwEnabled"}'
+    - '// @input float hoverBob = 1 {"hint":"Hovering after a throw: up-down bob amplitude, cm (0 = still)"}'
+    - '// @input float hoverSpin = 15 {"hint":"Hovering after a throw: slow turn around world up, degrees per second"}'
+    - '// @input AssignableType_1 drawer {"hint":"Line drawer on the wand"}'
+    - '// @input AssignableType_2 interactable {"hint":"Wand Interactable: disabled while the wand is in the hand"}'
+    - '// @input AssignableType_3 manipulation {"hint":"Wand InteractableManipulation: disabled while the wand is in the hand"}'
+    - '// @input vec3 tipAxis = {1,0,0} {"hint":"Wand local axis that points to its tip"}'
+    - '// @input float gripOffset = 6 {"hint":"Distance from the grip point to the wand pivot along the wand, cm (more = wand sticks out further)"}'
+    - '// @input vec3 gripShift = {0,0,0} {"hint":"Extra offset of the grip point in hand space (x = to thumb, y = out of palm, z = along fingers), cm"}'
+    - '// @input float followSpeed = 25 {"hint":"How fast the wand catches up with the hand (higher = stiffer, less smoothing)"}'

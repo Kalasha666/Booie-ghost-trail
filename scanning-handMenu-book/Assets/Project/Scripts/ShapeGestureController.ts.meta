@@ -1,0 +1,62 @@
+- !<AssetImportMetadata/f5bb6572-2957-4ff4-8935-83f5d91c90c0>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 552d9717-aa75-4dc1-8dd2-5a9aa0567279
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 552d9717-aa75-4dc1-8dd2-5a9aa0567279
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> ad15d6ca-02e2-4d40-8d97-b614e50458c4
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/ad15d6ca-02e2-4d40-8d97-b614e50458c4>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 568f924e-e709-4ea5-bc98-bc9b3205e513
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    colorizeLine: false
+    drawer: false
+    minScore: false
+    minSize: false
+    recognizedKeepTime: false
+    verbose: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - drawer: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      minScore: 0.300000
+      minSize: !<float> 8.000000
+      verbose: true
+      colorizeLine: true
+      recognizedKeepTime: !<float> 3.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input AssignableType_1 drawer {"hint":"Line drawer on the wand: its finished strokes are recognised"}'
+    - '// @input float minScore = 0.3 {"hint":"Minimal score 0..1 to accept a match (raise if it fires on random scribbles)"}'
+    - '// @input float minSize = 8 {"hint":"Drawings smaller than this (bounding box side, cm) are ignored"}'
+    - '// @input bool verbose = true {"hint":"Also log the best candidate and score when the drawing is rejected (for tuning)"}'
+    - "// @input bool colorizeLine = true {\"hint\":\"A recognised stroke turns the shape's colour and stays longer\"}"
+    - '// @input float recognizedKeepTime = 3 {"hint":"Extra seconds a recognised stroke stays fully visible before it fades", "showIf":"colorizeLine"}'

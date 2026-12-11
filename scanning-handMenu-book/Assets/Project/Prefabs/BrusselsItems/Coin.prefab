@@ -1,0 +1,269 @@
+- !<ObjectPrefab/c87ab7da-ebb4-4d50-999f-3ecedbda91c4>
+  PackagePath: ""
+  objects:
+    - !<own> d260ab3c-ac9c-428c-9485-08d53be70b9b
+  LazyLoading: false
+  RetainAssets: true
+  PreviewEnvironment: !<reference> 00000000-0000-0000-0000-000000000000
+- !<BodyComponent/18852d47-a2be-4274-abe7-252e5d1fc462>
+  PrefabRemaps:
+    []
+  Name: Physics Body
+  Enabled: true
+  Shape: !<Box>
+    FitVisual: false
+    Size: {x: 7.000000, y: 7.000000, z: 1.862000}
+  Matter: !<reference> 00000000-0000-0000-0000-000000000000
+  Filter: !<reference> 00000000-0000-0000-0000-000000000000
+  OverlapFilter: !<reference> 00000000-0000-0000-0000-000000000000
+  WorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  EnableSmoothing: false
+  PositionTension: 30.000000
+  RotationTension: 30.000000
+  ForceCompound: false
+  ExcludeFromParentCompounding: false
+  Intangible: false
+  ShowCollider: false
+  Dynamic: true
+  BodySetting: Mass
+  BodySettingValue: 1.000000
+  Damping: 0.000000
+  AngularDamping: 0.000000
+- !<SceneObject/1f5bf6ad-fba7-46b5-844b-ca9a2d0ad249>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a508b8a4-859a-4637-a89e-29273df8baf0
+  Components:
+    []
+- !<RenderMeshVisual/a112cbe8-a4ff-4057-82a1-46010220fcbb>
+  PrefabRemaps:
+    []
+  Name: ""
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 2b3ae53a-061c-4b73-a39c-a724150f78c4
+  Mesh: !<reference> c4a0ef96-25ba-482f-820c-75f73b9dacf8
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ScriptComponent/a322d466-b7bd-46d4-a0e5-256853deb7df>
+  PrefabRemaps:
+    []
+  Name: InteractableAudioFeedback
+  Enabled: true
+  ScriptAsset: !<reference> 1ad7da86-2c32-418c-bdf1-b7150c07c912
+  ScriptInputsDefault:
+    _playAudioOnTriggerEnd: true
+    _triggerEndAudioTrack: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      _playAudioOnTriggerStart: true
+      _triggerStartAudioTrack: !<reference.AudioTrackAsset> edad7d53-55da-40b1-9025-fad0e7207862
+      _playAudioOnTriggerEnd: true
+      _triggerEndAudioTrack: !<reference.AudioTrackAsset> 82028831-1631-4d7b-b548-ff6be4e0a2ba
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/a508b8a4-859a-4637-a89e-29273df8baf0>
+  PrefabRemaps:
+    []
+  Name: Gold collectible coin
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> a112cbe8-a4ff-4057-82a1-46010220fcbb
+- !<SceneObject/a7e38599-9782-46e2-8879-84f06769467e>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 1f5bf6ad-fba7-46b5-844b-ca9a2d0ad249
+  Components:
+    []
+- !<ScriptComponent/a85519d9-2b97-4e76-b9e8-8a42db4c4e01>
+  PrefabRemaps:
+    []
+  Name: PhysicsThrowController
+  Enabled: true
+  ScriptAsset: !<reference> 205058d7-f6bd-4f92-9413-163ffd28d5a0
+  ScriptInputsDefault:
+    floatUntilGrabbed: true
+    handVelocityMultiplier: true
+    throwForce: true
+    respawnDrop: true
+    debugLog: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      manipulation: !<MappingBased.AssignableType_1> df6b805a-c9c1-4a1e-b9fe-24767f03cbcd
+      body: !<reference.BodyComponent> 18852d47-a2be-4274-abe7-252e5d1fc462
+      floatUntilGrabbed: true
+      handVelocityMultiplier: !<float> 1.000000
+      throwForce: !<float> 150.000000
+      respawnDrop: !<float> 400.000000
+      debugLog: false
+  ScriptTypes:
+    "":
+      {}
+- !<ScriptComponent/ca88ac99-ebae-4eca-b3e9-84bc91b49c1a>
+  PrefabRemaps:
+    []
+  Name: Interactable
+  Enabled: true
+  ScriptAsset: !<reference> 652e631a-22d0-4941-9f74-2943df59f34c
+  ScriptInputsDefault:
+    targetingMode: true
+    ignoreInteractionPlane: true
+    keepHoverOnTrigger: true
+    enableInstantDrag: true
+    isScrollable: true
+    allowMultipleInteractors: true
+    enablePokeDirectionality: true
+    acceptableXDirections: true
+    acceptableYDirections: true
+    acceptableZDirections: true
+    useFilteredPinch: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      targetingMode: !<float> 3.000000
+      targetingVisual: !<float> 2.000000
+      ignoreInteractionPlane: false
+      includeCollidersInPhysics: true
+      keepHoverOnTrigger: false
+      enableInstantDrag: false
+      isScrollable: false
+      allowMultipleInteractors: true
+      enablePokeDirectionality: false
+      acceptableXDirections: !<float> 0.000000
+      acceptableYDirections: !<float> 0.000000
+      acceptableZDirections: !<float> 1.000000
+      useFilteredPinch: false
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/d260ab3c-ac9c-428c-9485-08d53be70b9b>
+  PrefabRemaps:
+    - 18852d47-a2be-4274-abe7-252e5d1fc462: 18852d47-a2be-4274-5418-dad1a2e03b9d
+    - 1f5bf6ad-fba7-46b5-844b-ca9a2d0ad249: 1f5bf6ad-fba7-46b5-7bb4-3565d2f52db6
+    - a112cbe8-a4ff-4057-82a1-46010220fcbb: a112cbe8-a4ff-4057-7d5e-b9fefddf0344
+    - a322d466-b7bd-46d4-a0e5-256853deb7df: a322d466-b7bd-46d4-5f1a-da97ac214820
+    - a508b8a4-859a-4637-a89e-29273df8baf0: a508b8a4-859a-4637-5761-d6d8c207450f
+    - a7e38599-9782-46e2-8879-84f06769467e: a7e38599-9782-46e2-7786-7b0f9896b981
+    - a85519d9-2b97-4e76-b9e8-8a42db4c4e01: a85519d9-2b97-4e76-4617-75bd24b3b1fe
+    - ca88ac99-ebae-4eca-b3e9-84bc91b49c1a: ca88ac99-ebae-4eca-4c16-7b436e4b63e5
+    - d260ab3c-ac9c-428c-9485-08d53be70b9b: d260ab3c-ac9c-428c-6b7a-f72ac418f464
+    - df6b805a-c9c1-4a1e-b9fe-24767f03cbcd: df6b805a-c9c1-4a1e-4601-db8980fc3432
+    - ed3e36b0-27ea-4097-b45f-86a8fcccfd07: ed3e36b0-27ea-4097-4ba0-7957033302f8
+  Name: Coin
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> ed3e36b0-27ea-4097-b45f-86a8fcccfd07
+  Components:
+    - !<own> 18852d47-a2be-4274-abe7-252e5d1fc462
+    - !<own> ca88ac99-ebae-4eca-b3e9-84bc91b49c1a
+    - !<own> df6b805a-c9c1-4a1e-b9fe-24767f03cbcd
+    - !<own> a322d466-b7bd-46d4-a0e5-256853deb7df
+    - !<own> a85519d9-2b97-4e76-b9e8-8a42db4c4e01
+- !<ScriptComponent/df6b805a-c9c1-4a1e-b9fe-24767f03cbcd>
+  PrefabRemaps:
+    []
+  Name: InteractableManipulation
+  Enabled: true
+  ScriptAsset: !<reference> 664b556b-1946-4c2c-866a-e675b4e86006
+  ScriptInputsDefault:
+    manipulateRootSceneObject: true
+    enableTranslation: true
+    enableRotation: true
+    minimumScaleFactor: true
+    maximumScaleFactor: true
+    enableStretchZ: true
+    zStretchFactorMin: true
+    zStretchFactorMax: true
+    useFilter: true
+    showTranslationProperties: true
+    _enableXTranslation: true
+    _enableYTranslation: true
+    _enableZTranslation: true
+    showRotationProperties: true
+    _rotationAxis: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      manipulateRootSceneObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      enableTranslation: true
+      enableRotation: true
+      enableScale: false
+      minimumScaleFactor: 0.250000
+      maximumScaleFactor: !<float> 20.000000
+      enableStretchZ: true
+      zStretchFactorMin: !<float> 1.000000
+      zStretchFactorMax: !<float> 12.000000
+      useFilter: true
+      showTranslationProperties: false
+      _enableXTranslation: true
+      _enableYTranslation: true
+      _enableZTranslation: true
+      showRotationProperties: false
+      _rotationAxis: All
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/ed3e36b0-27ea-4097-b45f-86a8fcccfd07>
+  PrefabRemaps:
+    []
+  Name: Gold Star Coin
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: -0.000000, z: -0.231000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 7.000000, y: 7.000000, z: 7.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a7e38599-9782-46e2-8879-84f06769467e
+  Components:
+    []

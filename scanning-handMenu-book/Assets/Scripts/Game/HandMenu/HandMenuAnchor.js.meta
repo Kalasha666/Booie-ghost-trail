@@ -1,0 +1,53 @@
+- !<AssetImportMetadata/72f060b2-d54d-46f1-b250-bb80cfb7e9f0>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 00aabe54-6525-4318-8bc1-2a391293f851
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 00aabe54-6525-4318-8bc1-2a391293f851
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 5bd3a026-856b-4eb3-8a96-58cb58b0f020
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/5bd3a026-856b-4eb3-8a96-58cb58b0f020>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: eff3c241-b6cb-4d6f-b1da-5ed3383743f2
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    camera: false
+    followSpeed: false
+    isDebugVisible: false
+    menu: false
+    offset: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - menu: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      camera: !<reference.Camera> 00000000-0000-0000-0000-000000000000
+      offset: !<Vec3> {x: 0.000000, y: 0.000000, z: 2.000000}
+      followSpeed: !<float> 12.000000
+      isDebugVisible: false
+  ScriptTypes:
+    -
+      {}

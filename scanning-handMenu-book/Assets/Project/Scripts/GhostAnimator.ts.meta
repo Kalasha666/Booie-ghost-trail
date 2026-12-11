@@ -1,0 +1,86 @@
+- !<AssetImportMetadata/55f78ba1-cc8f-4a7a-9c34-6225c692bc35>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 185838b4-4a6e-43d6-bc40-f9fbe6850999
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 185838b4-4a6e-43d6-bc40-f9fbe6850999
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 9436ec5e-5762-4a9d-ba51-627443e3cbce
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/9436ec5e-5762-4a9d-ba51-627443e3cbce>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: d1663c95-78bc-45e8-b127-90816813b1df
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    animation: false
+    animationPlayer: false
+    crossfade: false
+    interactable: false
+    lockWhileBusy: false
+    log: false
+    manipulation: false
+    reactionCooldown: false
+    reactionsInPlace: false
+    rootBone: false
+    testCue: false
+    throwController: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - animationPlayer: !<reference.AnimationPlayer> 00000000-0000-0000-0000-000000000000
+      animation: !<reference.AnimationAsset> 00000000-0000-0000-0000-000000000000
+      crossfade: 0.250000
+      manipulation: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      throwController: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      reactionCooldown: !<float> 4.000000
+      reactionsInPlace: true
+      rootBone: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      lockWhileBusy: true
+      interactable: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+      testCue: ""
+      log: false
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - "// @input Component.AnimationPlayer animationPlayer {\"hint\":\"Animation Player of the ghost (on its 'Root Scene' object)\"}"
+    - '// @input Asset.AnimationAsset animation {"hint":"The take from GhostAnimations.glb"}'
+    - '// @input float crossfade = 0.25 {"hint":"Seconds to blend when a cue is interrupted or Idle is left. 0 = always cut", "widget":"slider", "min":0, "max":1, "step":0.01}'
+    - '// @ui {"widget":"group_start", "label":"Reactions"}'
+    - '// @input AssignableType_1 manipulation {"hint":"InteractableManipulation of the character: no reactions while it is held. Empty = ignore"}'
+    - '// @input AssignableType_2 throwController {"hint":"ThrowController of the character: no reactions while it glides after a throw. Empty = ignore"}'
+    - '// @input float reactionCooldown = 4 {"hint":"Seconds after a reaction before the next one may play", "widget":"slider", "min":0, "max":20, "step":0.5}'
+    - '// @input bool reactionsInPlace = true {"hint":"A reaction plays in place: the body does not float forward, back or sideways (story cues still do)"}'
+    - '// @input SceneObject rootBone {"hint":"Root bone of the rig, moved by the cues. Empty = the child named BN_Root"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Interaction"}'
+    - "// @input bool lockWhileBusy = true {\"hint\":\"On = while a cue other than Idle plays or Booie speaks, the character can't be grabbed, poked or petted\"}"
+    - '// @input AssignableType_3 interactable {"hint":"Interactable of the character, turned off while it is busy. Empty = the one next to Manipulation", "showIf":"lockWhileBusy"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Test"}'
+    - "// @input string testCue {\"hint\":\"Cue played 1 s after the start, then Idle. 'All' plays every cue in turn\", \"widget\":\"combobox\", \"values\":[{\"label\":\"None\", \"value\":\"\"}, {\"label\":\"All\", \"value\":\"ALL\"}, {\"label\":\"01 Appearance\", \"value\":\"ANIM_01_APPEARANCE\"}, {\"label\":\"02 Introduction / listening\", \"value\":\"ANIM_02_INTRODUCTION_LISTENING\"}, {\"label\":\"03 Happy reaction\", \"value\":\"ANIM_03_HAPPY_REACTION\"}, {\"label\":\"04 Scanning\", \"value\":\"ANIM_04_SCANNING\"}, {\"label\":\"05 Gift reveal\", \"value\":\"ANIM_05_GIFT_REVEAL\"}, {\"label\":\"06 Move aside\", \"value\":\"ANIM_06_MOVE_ASIDE\"}, {\"label\":\"08 Excited spin\", \"value\":\"ANIM_08_EXCITED_SPIN\"}, {\"label\":\"09 Offer selection\", \"value\":\"ANIM_09_OFFER_SELECTION\"}, {\"label\":\"10 Star activation\", \"value\":\"ANIM_10_STAR_ACTIVATION\"}]}"
+    - '// @input bool log {"hint":"Print each cue start and end to the Logger"}'
+    - '// @ui {"widget":"group_end"}'

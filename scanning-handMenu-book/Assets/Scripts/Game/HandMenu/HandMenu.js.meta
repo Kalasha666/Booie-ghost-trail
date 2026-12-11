@@ -1,0 +1,53 @@
+- !<AssetImportMetadata/338d1285-8cd4-48cc-b431-9c65fb58da19>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> b6f94b1d-4e72-4782-a55f-a4279455c5cb
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> b6f94b1d-4e72-4782-a55f-a4279455c5cb
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 20d97ec2-eb28-4d29-8a67-7de9925dccd7
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/20d97ec2-eb28-4d29-8a67-7de9925dccd7>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 7972c455-e93a-4136-be3c-644f9178f068
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    bookButton: false
+    coinsCounter: false
+    handButton: false
+    starsCounter: false
+    wandButton: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - handButton: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      bookButton: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      wandButton: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      coinsCounter: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      starsCounter: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}

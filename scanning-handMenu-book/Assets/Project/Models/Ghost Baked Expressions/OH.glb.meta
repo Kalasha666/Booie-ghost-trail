@@ -1,0 +1,1165 @@
+- !<AssetImportMetadata/97ba65ee-ab53-4fbe-8d06-702f985cc3a6>
+  ImportedAssetIds:
+    .hidden/Body: !<reference> 662e04fe-544f-4afa-a5ec-9606e7643df1
+    03025cd69ec01ec6: !<reference> 393a2b0f-eaad-48b8-8f72-759434a7fbf5
+    0707fdc46de47a1f: !<reference> b83e452e-9689-4f34-852d-0efe80df04bd
+    0dd283b1ec786259: !<reference> 1e3ff2a8-b39d-4082-9c00-47dcd305c9db
+    10f48dd1558d2b8a: !<reference> 1934bccb-1f90-4049-8e4a-5d09f6cd8a57
+    1ac42f6850dbf094: !<reference> d53bb4fc-3ab2-4510-b489-2906a73faace
+    1b96c49d10ba2335: !<reference> 15d474f4-a053-40d1-a0fe-197e7c2ff9c2
+    21df3115d5bfabfa: !<reference> ffeb831c-34b2-4556-82b4-117fe840240a
+    26ba073d67b9d0dd: !<reference> d7fcdaf0-81cf-448d-aa05-3a9d60a6d052
+    280632edfa5a8e28: !<reference> 201fd451-3e86-4a45-9052-749aaead7808
+    294e8833802c752a: !<reference> dba446c6-f446-412f-810c-04c290a573a4
+    2bd87dc813478294: !<reference> 36528553-9fad-46ac-96b5-bbe62a3741b1
+    2ce3e821cbd66428: !<reference> b079763d-bbce-4a4c-9152-5ba5153310d9
+    37bc98f89ca6706f: !<reference> 161fbd7a-dc10-4444-85dc-7da7feb41e7d
+    3d6f892ecbd2c587: !<reference> 741c2b90-abc3-40ed-87cb-6efe97a03f01
+    3ecfc975c4a1bdad: !<reference> 9f47db8e-a384-4dc0-a6ab-4f163b0d6821
+    4571fd0e2d3ad18c: !<reference> 76161c01-ea54-4cb6-a06b-c6ec14fa2bf1
+    47e22558870a4c4b: !<reference> 1c7f7014-e7f1-4a2e-87d8-5c76564ccf8a
+    4dbee8d7092478b5: !<reference> 6c4dad51-d423-46eb-8f81-516d8388591c
+    5093fdd4986b033c: !<reference> 3fd98ac7-031c-4dad-95bb-aac178e20d05
+    5837de02258042b5: !<reference> df594490-20b8-4b58-821c-686887f501d4
+    58b22e932c53627a: !<reference> 1aa49154-0dbe-4286-9081-20619d480432
+    5c4ff53b5310f206: !<reference> 1a572d4f-7f92-4219-8b6f-751c6a863cb8
+    5cb1dff4b5ff110e: !<reference> 2192fa2c-66a6-4e78-ad67-b1574a1a4df7
+    6231d4cea640ff9c: !<reference> 04ba19fd-fbc5-496e-95b1-cd47b74bed16
+    62a25a9df611b569: !<reference> 81e4b34e-10b4-4ad2-b2c6-0e4622d4ac99
+    66d68356be095b36: !<reference> 2976605a-9c75-4f05-a44a-7ebf65d55134
+    67ff69f8dce414df: !<reference> 0d19a57f-f2d8-4508-94fc-e28e0e677c45
+    69bde9288eb8b9ed: !<reference> a70e7622-e86a-4619-9ecb-152141c84d76
+    6ac20ada9bd1f81b: !<reference> 15abc6a5-7612-4246-b803-3c2b4ed4f413
+    6c6b8ab3d35ca3c5: !<reference> 2ee5585a-8e0c-437e-9450-5989ef3e85e3
+    6d2c9274850b9f8d: !<reference> a62e6adb-bf29-407b-acca-9d9e333b8aa3
+    73032edea7744607: !<reference> a9e80e83-3a74-4f17-a6aa-21b14bf0d8d1
+    75c1622e204aea28: !<reference> fcf83ed4-8ba7-4d9e-9eb7-2d00d2f18841
+    7b125081feb383d8: !<reference> 8d908330-be77-43b2-ae6f-fc78507f9e17
+    7fdb31506cd6985d: !<reference> 2d757854-48b8-4afe-b247-3dee1d098b5f
+    84a006813b8d0306: !<reference> c5069b4b-7fee-40a2-ae23-d997f52831b6
+    88ab437fd121cc69: !<reference> effbb3f5-e497-41b6-970c-4f05a5d92e54
+    8af1ca46b1dfa40d: !<reference> 3a990815-6ea5-4536-a5f6-acac4afb3741
+    8c30009036734f9c: !<reference> 332f313a-5ca9-42c8-9444-af7f523e4fe0
+    9a223fee0c2e4fec: !<reference> 66b2dec4-c2bb-4a92-9189-c6936595dca3
+    9b2c2eeeb9120876: !<reference> 630717f9-c1e0-4523-8375-0ecf9466f9d2
+    Materials/Body: !<reference> 18bfe4e5-9366-461b-b479-ee5fdb12f10c
+    Materials/Body|Body|GraphPassInfo: !<reference> 9f58fe33-a7b1-4d2c-b621-7a95db342aa4
+    Materials/Eye shell: !<reference> 150a76dd-cafc-4532-8f2e-5831b00f6833
+    Materials/Eye shell|Eye shell|GraphPassInfo: !<reference> 3f158f11-3280-48fd-9ab0-68e4d4ce7e4c
+    Meshes/GHOST: !<reference> 49a7b3a5-7d57-4e2c-93c4-aa4df2972a0b
+    Meshes/GHOST1: !<reference> 354466ce-ef3a-40b5-9b9f-6697274ebdcb
+    Scene: !<reference> 324f1e0c-3b85-47db-94af-10bf72f05339
+    a3c3c227a7f10c09: !<reference> 74118a0e-ad77-48b0-83a9-f5133c5e387e
+    a69a0dcd1b29532b: !<reference> fdb42b89-ffc2-496b-bfea-f729c857e21a
+    aea0a4f75b04e877: !<reference> 44b8849e-5f77-47ac-ae96-be123e763001
+    b0305c7763e30169: !<reference> a5cd1713-1e8c-46e9-b551-850ad39ca8f7
+    b2e148f88f206cd7: !<reference> 1cd7aff1-1c10-4792-9bb2-b5df20136e0c
+    b37f3abf977bbae5: !<reference> a4ebc947-3fc2-4363-80ed-10a8bb4852f6
+    ba9107793cd7c998: !<reference> 5d34a203-cbb2-4332-b7d3-e48d1a6dec58
+    bcd5a3b14bc10545: !<reference> 10165539-9039-4e84-bf3a-269e16aa48d7
+    c33b0b5fe1933fd9: !<reference> 43996e5c-8fcd-4e95-b7fc-5c31824797e4
+    cbd39f9c70eb95c8: !<reference> 77d5ca86-f0a1-43ba-a74e-c709e0a20e13
+    d357bdd2dd51cffa: !<reference> 098d4550-3df2-4f66-bbfb-09577c1c2f3b
+    d629b9d1bcf5ae1a: !<reference> 793b8055-c6db-4db2-b318-70275c8ae64e
+    d882cad62ed950d9: !<reference> fb98a41d-4ba6-4d74-8951-0586c576184b
+    d8f253ae0fd3d1ff: !<reference> e74357bf-e352-470c-985e-f4f7c256b61d
+    dfe608d896cf7184: !<reference> 6585a474-d632-4668-b7d1-9e53dc08cc01
+    e54e8b7e287fdf1f: !<reference> 05b9efc9-7323-4cc5-a196-415050c290ec
+    e87aa0fb55a20362: !<reference> deee732f-44fd-46fc-8038-dc1fd10d719b
+    e9583a607f56310f: !<reference> d47bf880-1449-4167-b00c-a2f4e0dd728d
+    e98c730d2d3c9f98: !<reference> a9874b7c-0c38-4006-a243-4fd01236e189
+    e9c80bac159419f6: !<reference> 6d726de8-8719-44d0-80d3-d424c5ed5cad
+    e9d6ef8e06051c19: !<reference> 616f2a28-2792-42db-abc7-fccf10e0f801
+    f0d4001738b88c75: !<reference> 24c9cffc-0960-4db6-a405-7374bb26d124
+    f552e1fd3c1e77e8: !<reference> 56ed54a2-9f94-40c5-896d-b17ca30d244e
+    f9a3f150967bb369: !<reference> 5420e963-598e-4e1d-935d-5f85e37fd186
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 324f1e0c-3b85-47db-94af-10bf72f05339
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 483c748b-38f7-46c1-9095-a5f8d1d03060
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/04ba19fd-fbc5-496e-6a4e-32b848b412e9>
+  PrefabRemaps:
+    []
+  Name: BN_fold_1F
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.080188, y: -0.000000, z: -0.000000}
+    Rotation: {x: -2.647190, y: 0.987325, z: -141.786514}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> deee732f-44fd-46fc-7fc7-23e02ef28e64
+  Components:
+    []
+- !<SceneObject/05b9efc9-7323-4cc5-5e69-beafaf3d6f13>
+  PrefabRemaps:
+    []
+  Name: BN_small_L_2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.047108, y: 0.000000, z: -0.000000}
+    Rotation: {x: 9.494052, y: 25.309809, z: 5.096541}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 3a990815-6ea5-4536-5a09-5353b504c8be
+  Components:
+    []
+- !<SceneObject/098d4550-3df2-4f66-4404-f6a883e3d0c4>
+  PrefabRemaps:
+    []
+  Name: BN_Root
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: 0.238617, z: 0.000000}
+    Rotation: {x: 0.000556, y: -0.000000, z: 89.999931}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 1934bccb-1f90-4049-71b5-a2f6093275a8
+    - !<own> 04ba19fd-fbc5-496e-6a4e-32b848b412e9
+    - !<own> b83e452e-9689-4f34-7ad2-f1017f20fb42
+    - !<own> 77d5ca86-f0a1-43ba-58b1-38f61f5df1ec
+    - !<own> 10165539-9039-4e84-40c5-d961e955b728
+    - !<own> 9f47db8e-a384-4dc0-5954-b0e9c4f297de
+    - !<own> 201fd451-3e86-4a45-6fad-8b65515287f7
+    - !<own> 44b8849e-5f77-47ac-5169-41edc189cffe
+    - !<own> 616f2a28-2792-42db-5438-0330ef1f07fe
+  Components:
+    []
+- !<SceneObject/0d19a57f-f2d8-4508-6b03-1d71f19883ba>
+  PrefabRemaps:
+    []
+  Name: BN_fold_3C
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.111591, y: -0.000000, z: 0.000000}
+    Rotation: {x: -1.003889, y: 2.815863, z: -11.902263}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/10165539-9039-4e84-40c5-d961e955b728>
+  PrefabRemaps:
+    []
+  Name: BN_fold_1B
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.080188, y: -0.000000, z: -0.000000}
+    Rotation: {x: -50.173012, y: -41.149952, z: 152.227051}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 393a2b0f-eaad-48b8-708d-8a6bcb58040a
+  Components:
+    []
+- !<SceneObject/15abc6a5-7612-4246-47fc-c3d4b12b0bec>
+  PrefabRemaps:
+    []
+  Name: BN_middle_R_3
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.027167, y: -0.000000, z: 0.000000}
+    Rotation: {x: -4.654257, y: -1.219374, z: 39.908882}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/15d474f4-a053-40d1-5f01-e68183d0063d>
+  PrefabRemaps:
+    []
+  Name: BN_fold_2C
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.121207, y: 0.000000, z: -0.000000}
+    Rotation: {x: 0.537434, y: -1.871687, z: 19.908998}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 0d19a57f-f2d8-4508-6b03-1d71f19883ba
+  Components:
+    []
+- !<SceneObject/161fbd7a-dc10-4444-7a23-8258014be182>
+  PrefabRemaps:
+    []
+  Name: BN_middle_R_1
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.070625, y: 0.000000, z: 0.000000}
+    Rotation: {x: -4.122807, y: 17.228718, z: -44.268257}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 66b2dec4-c2bb-4a92-6e76-396c9a6a235c
+  Components:
+    []
+- !<SceneObject/1934bccb-1f90-4049-71b5-a2f6093275a8>
+  PrefabRemaps:
+    []
+  Name: BN_shoulder_L
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.080188, y: -0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 1.496642, z: -90.017921}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 8d908330-be77-43b2-5190-0387af8061e8
+  Components:
+    []
+- !<SceneObject/1a572d4f-7f92-4219-7490-8ae39579c347>
+  PrefabRemaps:
+    []
+  Name: BN_middle_L_3
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.027167, y: -0.000000, z: -0.000000}
+    Rotation: {x: 4.166756, y: -0.313615, z: -50.265743}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/1aa49154-0dbe-4286-6f7e-df9e62b7fbcd>
+  PrefabRemaps:
+    []
+  Name: BN_index_R_3
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.027168, y: 0.000000, z: -0.000000}
+    Rotation: {x: 2.269350, y: -4.243234, z: 7.269306}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/1c7f7014-e7f1-4a2e-7827-a389a9b33075>
+  PrefabRemaps:
+    []
+  Name: BN Thumb_r_3
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.028193, y: 0.000000, z: -0.000000}
+    Rotation: {x: -1.136847, y: -2.903712, z: -1.087431}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/1cd7aff1-1c10-4792-644d-4a20dfec91f3>
+  PrefabRemaps:
+    []
+  Name: BN_Thumb_L_1
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.070625, y: 0.000000, z: 0.000000}
+    Rotation: {x: -132.878036, y: -49.534370, z: -28.832134}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> dba446c6-f446-412f-7ef3-fb3d6f5a8c5b
+  Components:
+    []
+- !<SceneObject/1e3ff2a8-b39d-4082-63ff-b8232cfa3624>
+  PrefabRemaps:
+    []
+  Name: BN_fold_2A
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.121207, y: 0.000000, z: -0.000000}
+    Rotation: {x: -0.916888, y: -1.877874, z: -9.903402}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 6d726de8-8719-44d0-7f2c-2bdb3a12a352
+  Components:
+    []
+- !<SceneObject/201fd451-3e86-4a45-6fad-8b65515287f7>
+  PrefabRemaps:
+    []
+  Name: BN_fold_1D
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.080188, y: -0.000000, z: -0.000000}
+    Rotation: {x: -129.825684, y: 41.150440, z: 152.227921}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 36528553-9fad-46ac-694a-4419d5c8be4e
+  Components:
+    []
+- !<RenderMeshVisual/2192fa2c-66a6-4e78-5298-4ea8b5e5b208>
+  PrefabRemaps:
+    []
+  Name: GHOST
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 18bfe4e5-9366-461b-b479-ee5fdb12f10c
+  Mesh: !<reference> 49a7b3a5-7d57-4e2c-93c4-aa4df2972a0b
+  Skin: !<reference> 74118a0e-ad77-48b0-7c56-0aecc3a1c781
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/24c9cffc-0960-4db6-5bfa-8c8b44d92edb>
+  PrefabRemaps:
+    []
+  Name: BN_fold_3D
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.111591, y: 0.000000, z: -0.000000}
+    Rotation: {x: 0.708941, y: 3.223585, z: 6.897394}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/2976605a-9c75-4f05-5bb5-81409a2aaecb>
+  PrefabRemaps:
+    []
+  Name: RootNode
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 332f313a-5ca9-42c8-6bbb-5080adc1b01f
+    - !<own> 098d4550-3df2-4f66-4404-f6a883e3d0c4
+  Components:
+    []
+- !<SceneObject/2d757854-48b8-4afe-4db8-c211e2f674a0>
+  PrefabRemaps:
+    []
+  Name: BN_small_L_1
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.070625, y: 0.000000, z: 0.000000}
+    Rotation: {x: 153.354462, y: 53.666050, z: -16.067827}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 05b9efc9-7323-4cc5-5e69-beafaf3d6f13
+  Components:
+    []
+- !<SceneObject/2ee5585a-8e0c-437e-6baf-a67610c17a1c>
+  PrefabRemaps:
+    []
+  Name: BN_lower ArmR
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.096382, y: 0.000000, z: -0.000000}
+    Rotation: {x: -0.000000, y: -49.533688, z: 0.278586}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 161fbd7a-dc10-4444-7a23-8258014be182
+    - !<own> b079763d-bbce-4a4c-6ead-a45aeaccef26
+    - !<own> df594490-20b8-4b58-7de3-9797780afe2b
+    - !<own> 6c4dad51-d423-46eb-707e-ae927c77a6e3
+  Components:
+    []
+- !<SceneObject/332f313a-5ca9-42c8-6bbb-5080adc1b01f>
+  PrefabRemaps:
+    []
+  Name: GHOST
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.345975, z: -0.008080}
+    Rotation: {x: -90.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 7.454999, y: 7.454999, z: 7.454999}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 2192fa2c-66a6-4e78-5298-4ea8b5e5b208
+    - !<own> d47bf880-1449-4167-4ff3-5d0b1f228d72
+- !<SceneObject/36528553-9fad-46ac-694a-4419d5c8be4e>
+  PrefabRemaps:
+    []
+  Name: BN_fold_2D
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.121207, y: 0.000000, z: 0.000000}
+    Rotation: {x: -0.749676, y: -1.950643, z: -14.905686}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 24c9cffc-0960-4db6-5bfa-8c8b44d92edb
+  Components:
+    []
+- !<SceneObject/393a2b0f-eaad-48b8-708d-8a6bcb58040a>
+  PrefabRemaps:
+    []
+  Name: BN_fold_2B
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.121207, y: -0.000000, z: 0.000000}
+    Rotation: {x: 0.916867, y: -1.877922, z: 9.903449}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 630717f9-c1e0-4523-7c8a-f1306b99062d
+  Components:
+    []
+- !<SceneObject/3a990815-6ea5-4536-5a09-5353b504c8be>
+  PrefabRemaps:
+    []
+  Name: BN_small_L_3
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.027167, y: -0.000000, z: -0.000000}
+    Rotation: {x: -2.009198, y: -2.693066, z: 30.261383}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/3fd98ac7-031c-4dad-6a44-553e871df2fa>
+  PrefabRemaps:
+    []
+  Name: BN_small_R_2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.047108, y: -0.000000, z: 0.000000}
+    Rotation: {x: -10.859552, y: 22.023043, z: 13.127957}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a9e80e83-3a74-4f17-5955-de4eb40f272e
+  Components:
+    []
+- !<SceneObject/43996e5c-8fcd-4e95-4803-a3ce7db8681b>
+  PrefabRemaps:
+    []
+  Name: BN_pony2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.064328, y: -0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: -0.000000, z: 28.088083}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/44b8849e-5f77-47ac-5169-41edc189cffe>
+  PrefabRemaps:
+    []
+  Name: BN_fold_1E
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.080188, y: -0.000000, z: -0.000000}
+    Rotation: {x: 125.195908, y: 33.203663, z: -159.865494}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a9874b7c-0c38-4006-5dbc-b02fedc91e76
+  Components:
+    []
+- !<ObjectPrefabAssetData/483c748b-38f7-46c1-9095-a5f8d1d03060>
+  Prototype: !<ObjectOwner/7b5229d1-93c2-485e-9c7a-e44bc92d495e>
+    PackagePath: ""
+    objects:
+      - !<own> d7fcdaf0-81cf-448d-55fa-c5629f592fad
+- !<SceneObject/5420e963-598e-4e1d-6ca2-a07a1c802e79>
+  PrefabRemaps:
+    []
+  Name: 6BN_middle_L_2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.047108, y: 0.000000, z: 0.000000}
+    Rotation: {x: -0.042924, y: -12.751528, z: -9.760756}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 1a572d4f-7f92-4219-7490-8ae39579c347
+  Components:
+    []
+- !<SceneObject/56ed54a2-9f94-40c5-7692-4e835cf2dbb1>
+  PrefabRemaps:
+    []
+  Name: BN_index_L_2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.047108, y: 0.000000, z: 0.000000}
+    Rotation: {x: 1.745641, y: -14.145704, z: 21.719545}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> fcf83ed4-8ba7-4d9e-6148-d2ff2d0e77be
+  Components:
+    []
+- !<SceneObject/5d34a203-cbb2-4332-482c-1b72e59213a7>
+  PrefabRemaps:
+    []
+  Name: BN_Thumb_L_3
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.028193, y: -0.000000, z: 0.000000}
+    Rotation: {x: 9.087611, y: 13.722839, z: 22.995638}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/616f2a28-2792-42db-5438-0330ef1f07fe>
+  PrefabRemaps:
+    []
+  Name: BN_shoulder_R
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.080188, y: -0.000000, z: -0.000000}
+    Rotation: {x: 0.000000, y: 1.497756, z: 90.017769}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a4ebc947-3fc2-4363-7f12-ef5744b7ad09
+  Components:
+    []
+- !<SceneObject/630717f9-c1e0-4523-7c8a-f1306b99062d>
+  PrefabRemaps:
+    []
+  Name: BN_fold_3B
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.111591, y: 0.000000, z: -0.000000}
+    Rotation: {x: -0.133381, y: 3.297857, z: 3.118851}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/6585a474-d632-4668-482e-61ac23f733fe>
+  PrefabRemaps:
+    []
+  Name: BN_index_R_2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.047108, y: 0.000000, z: 0.000000}
+    Rotation: {x: -5.737668, y: -24.115980, z: -19.032244}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 1aa49154-0dbe-4286-6f7e-df9e62b7fbcd
+  Components:
+    []
+- !<SceneObject/66b2dec4-c2bb-4a92-6e76-396c9a6a235c>
+  PrefabRemaps:
+    []
+  Name: 6BN_middle_R_2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.047108, y: -0.000000, z: -0.000000}
+    Rotation: {x: -4.593250, y: -13.413227, z: 37.826904}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 15abc6a5-7612-4246-47fc-c3d4b12b0bec
+  Components:
+    []
+- !<SceneObject/6c4dad51-d423-46eb-707e-ae927c77a6e3>
+  PrefabRemaps:
+    []
+  Name: BN_small_R_1
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.070625, y: 0.000000, z: 0.000000}
+    Rotation: {x: -169.630463, y: 48.427258, z: -3.746987}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 3fd98ac7-031c-4dad-6a44-553e871df2fa
+  Components:
+    []
+- !<SceneObject/6d726de8-8719-44d0-7f2c-2bdb3a12a352>
+  PrefabRemaps:
+    []
+  Name: BN_fold_3A
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.111591, y: 0.000000, z: -0.000000}
+    Rotation: {x: 0.708914, y: 3.223577, z: 6.897368}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<Skin/74118a0e-ad77-48b0-7c56-0aecc3a1c781>
+  PrefabRemaps:
+    []
+  Name: component_2
+  Enabled: true
+  skinBones:
+    6BN_middle_L_2: !<reference> 5420e963-598e-4e1d-6ca2-a07a1c802e79
+    6BN_middle_R_2: !<reference> 66b2dec4-c2bb-4a92-6e76-396c9a6a235c
+    BN Thumb_r_3: !<reference> 1c7f7014-e7f1-4a2e-7827-a389a9b33075
+    BN_EYE_L: !<reference> 81e4b34e-10b4-4ad2-4d39-f1b9dd2b5366
+    BN_EYE_R: !<reference> a5cd1713-1e8c-46e9-4aae-7af52c635708
+    BN_Head: !<reference> d53bb4fc-3ab2-4510-4b76-d6f958c05531
+    BN_Index_L_1: !<reference> a70e7622-e86a-4619-6134-eadebe37b289
+    BN_Neck: !<reference> b83e452e-9689-4f34-7ad2-f1017f20fb42
+    BN_Root: !<reference> 098d4550-3df2-4f66-4404-f6a883e3d0c4
+    BN_TUNG_1: !<reference> a62e6adb-bf29-407b-5335-6261ccc4755c
+    BN_TUNG_2: !<reference> 793b8055-c6db-4db2-4ce7-8fd8a37519b1
+    BN_Thumb_L_1: !<reference> 1cd7aff1-1c10-4792-644d-4a20dfec91f3
+    BN_Thumb_L_2: !<reference> dba446c6-f446-412f-7ef3-fb3d6f5a8c5b
+    BN_Thumb_L_3: !<reference> 5d34a203-cbb2-4332-482c-1b72e59213a7
+    BN_Thumb_R_1: !<reference> df594490-20b8-4b58-7de3-9797780afe2b
+    BN_Thumb_R_2: !<reference> 741c2b90-abc3-40ed-7834-9101685fc0fe
+    BN_fold_1A: !<reference> 77d5ca86-f0a1-43ba-58b1-38f61f5df1ec
+    BN_fold_1B: !<reference> 10165539-9039-4e84-40c5-d961e955b728
+    BN_fold_1C: !<reference> 9f47db8e-a384-4dc0-5954-b0e9c4f297de
+    BN_fold_1D: !<reference> 201fd451-3e86-4a45-6fad-8b65515287f7
+    BN_fold_1E: !<reference> 44b8849e-5f77-47ac-5169-41edc189cffe
+    BN_fold_1F: !<reference> 04ba19fd-fbc5-496e-6a4e-32b848b412e9
+    BN_fold_2A: !<reference> 1e3ff2a8-b39d-4082-63ff-b8232cfa3624
+    BN_fold_2B: !<reference> 393a2b0f-eaad-48b8-708d-8a6bcb58040a
+    BN_fold_2C: !<reference> 15d474f4-a053-40d1-5f01-e68183d0063d
+    BN_fold_2D: !<reference> 36528553-9fad-46ac-694a-4419d5c8be4e
+    BN_fold_2E: !<reference> a9874b7c-0c38-4006-5dbc-b02fedc91e76
+    BN_fold_2F: !<reference> deee732f-44fd-46fc-7fc7-23e02ef28e64
+    BN_fold_3A: !<reference> 6d726de8-8719-44d0-7f2c-2bdb3a12a352
+    BN_fold_3B: !<reference> 630717f9-c1e0-4523-7c8a-f1306b99062d
+    BN_fold_3C: !<reference> 0d19a57f-f2d8-4508-6b03-1d71f19883ba
+    BN_fold_3D: !<reference> 24c9cffc-0960-4db6-5bfa-8c8b44d92edb
+    BN_fold_3E: !<reference> e74357bf-e352-470c-67a1-0b083da949e2
+    BN_fold_3F: !<reference> fb98a41d-4ba6-4d74-76ae-fa793a89e7b4
+    BN_index_L_2: !<reference> 56ed54a2-9f94-40c5-7692-4e835cf2dbb1
+    BN_index_L_3: !<reference> fcf83ed4-8ba7-4d9e-6148-d2ff2d0e77be
+    BN_index_R_1: !<reference> b079763d-bbce-4a4c-6ead-a45aeaccef26
+    BN_index_R_2: !<reference> 6585a474-d632-4668-482e-61ac23f733fe
+    BN_index_R_3: !<reference> 1aa49154-0dbe-4286-6f7e-df9e62b7fbcd
+    BN_lower ArmR: !<reference> 2ee5585a-8e0c-437e-6baf-a67610c17a1c
+    BN_lowerArm_L: !<reference> 76161c01-ea54-4cb6-5f94-3913eb05d40e
+    BN_middle_L_1: !<reference> c5069b4b-7fee-40a2-51dc-26680ad7ce49
+    BN_middle_L_3: !<reference> 1a572d4f-7f92-4219-7490-8ae39579c347
+    BN_middle_R_1: !<reference> 161fbd7a-dc10-4444-7a23-8258014be182
+    BN_middle_R_3: !<reference> 15abc6a5-7612-4246-47fc-c3d4b12b0bec
+    BN_pony1: !<reference> fdb42b89-ffc2-496b-4015-08d637a81de5
+    BN_pony2: !<reference> 43996e5c-8fcd-4e95-4803-a3ce7db8681b
+    BN_shoulder_L: !<reference> 1934bccb-1f90-4049-71b5-a2f6093275a8
+    BN_shoulder_R: !<reference> 616f2a28-2792-42db-5438-0330ef1f07fe
+    BN_small_L_1: !<reference> 2d757854-48b8-4afe-4db8-c211e2f674a0
+    BN_small_L_2: !<reference> 05b9efc9-7323-4cc5-5e69-beafaf3d6f13
+    BN_small_L_3: !<reference> 3a990815-6ea5-4536-5a09-5353b504c8be
+    BN_small_R_1: !<reference> 6c4dad51-d423-46eb-707e-ae927c77a6e3
+    BN_small_R_2: !<reference> 3fd98ac7-031c-4dad-6a44-553e871df2fa
+    BN_small_R_3: !<reference> a9e80e83-3a74-4f17-5955-de4eb40f272e
+    BN_top Arm_R: !<reference> a4ebc947-3fc2-4363-7f12-ef5744b7ad09
+    BN_topArm_L: !<reference> 8d908330-be77-43b2-5190-0387af8061e8
+    GHOST: !<reference> 332f313a-5ca9-42c8-6bbb-5080adc1b01f
+    RootNode: !<reference> 2976605a-9c75-4f05-5bb5-81409a2aaecb
+- !<SceneObject/741c2b90-abc3-40ed-7834-9101685fc0fe>
+  PrefabRemaps:
+    []
+  Name: BN_Thumb_R_2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.049320, y: -0.000000, z: 0.000000}
+    Rotation: {x: 0.179051, y: -9.961335, z: -12.524273}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 1c7f7014-e7f1-4a2e-7827-a389a9b33075
+  Components:
+    []
+- !<SceneObject/76161c01-ea54-4cb6-5f94-3913eb05d40e>
+  PrefabRemaps:
+    []
+  Name: BN_lowerArm_L
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.096382, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000014, y: -54.533699, z: -0.278583}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> c5069b4b-7fee-40a2-51dc-26680ad7ce49
+    - !<own> 2d757854-48b8-4afe-4db8-c211e2f674a0
+    - !<own> 1cd7aff1-1c10-4792-644d-4a20dfec91f3
+    - !<own> a70e7622-e86a-4619-6134-eadebe37b289
+  Components:
+    []
+- !<SceneObject/77d5ca86-f0a1-43ba-58b1-38f61f5df1ec>
+  PrefabRemaps:
+    []
+  Name: BN_fold_1A
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.080188, y: -0.000000, z: -0.000000}
+    Rotation: {x: 50.174316, y: -41.150444, z: -152.228119}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 1e3ff2a8-b39d-4082-63ff-b8232cfa3624
+  Components:
+    []
+- !<SceneObject/793b8055-c6db-4db2-4ce7-8fd8a37519b1>
+  PrefabRemaps:
+    []
+  Name: BN_TUNG_2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.032480, y: 0.000000, z: -0.000000}
+    Rotation: {x: 0.000000, y: -0.000000, z: -20.094118}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/81e4b34e-10b4-4ad2-4d39-f1b9dd2b5366>
+  PrefabRemaps:
+    []
+  Name: BN_EYE_L
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.104642, y: -0.080088, z: 0.088607}
+    Rotation: {x: 89.998695, y: -89.625702, z: 90.001831}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/8d908330-be77-43b2-5190-0387af8061e8>
+  PrefabRemaps:
+    []
+  Name: BN_topArm_L
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.155224, y: -0.000001, z: 0.000000}
+    Rotation: {x: -8.223330, y: 10.875689, z: -50.768902}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 76161c01-ea54-4cb6-5f94-3913eb05d40e
+  Components:
+    []
+- !<SceneObject/9f47db8e-a384-4dc0-5954-b0e9c4f297de>
+  PrefabRemaps:
+    []
+  Name: BN_fold_1C
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.080188, y: -0.000000, z: -0.000000}
+    Rotation: {x: 2.551969, y: 1.214976, z: 136.790619}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 15d474f4-a053-40d1-5f01-e68183d0063d
+  Components:
+    []
+- !<SceneObject/a4ebc947-3fc2-4363-7f12-ef5744b7ad09>
+  PrefabRemaps:
+    []
+  Name: BN_top Arm_R
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.155224, y: 0.000001, z: 0.000000}
+    Rotation: {x: -6.271098, y: 9.116075, z: 48.571987}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 2ee5585a-8e0c-437e-6baf-a67610c17a1c
+  Components:
+    []
+- !<SceneObject/a5cd1713-1e8c-46e9-4aae-7af52c635708>
+  PrefabRemaps:
+    []
+  Name: BN_EYE_R
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.104642, y: 0.078794, z: 0.088607}
+    Rotation: {x: 89.998695, y: -89.625702, z: 90.001831}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/a62e6adb-bf29-407b-5335-6261ccc4755c>
+  PrefabRemaps:
+    []
+  Name: BN_TUNG_1
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000891, y: -0.000000, z: 0.108995}
+    Rotation: {x: -90.000000, y: -79.184021, z: -0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 793b8055-c6db-4db2-4ce7-8fd8a37519b1
+  Components:
+    []
+- !<SceneObject/a70e7622-e86a-4619-6134-eadebe37b289>
+  PrefabRemaps:
+    []
+  Name: BN_Index_L_1
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.070625, y: 0.000000, z: 0.000000}
+    Rotation: {x: 178.716537, y: -35.273956, z: 29.870211}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 56ed54a2-9f94-40c5-7692-4e835cf2dbb1
+  Components:
+    []
+- !<SceneObject/a9874b7c-0c38-4006-5dbc-b02fedc91e76>
+  PrefabRemaps:
+    []
+  Name: BN_fold_2E
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.121207, y: 0.000000, z: 0.000000}
+    Rotation: {x: 1.515415, y: -1.462177, z: -10.100850}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> e74357bf-e352-470c-67a1-0b083da949e2
+  Components:
+    []
+- !<SceneObject/a9e80e83-3a74-4f17-5955-de4eb40f272e>
+  PrefabRemaps:
+    []
+  Name: BN_small_R_3
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.027167, y: 0.000000, z: -0.000000}
+    Rotation: {x: -15.949566, y: 17.545586, z: -17.467773}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/b079763d-bbce-4a4c-6ead-a45aeaccef26>
+  PrefabRemaps:
+    []
+  Name: BN_index_R_1
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.070625, y: 0.000000, z: 0.000000}
+    Rotation: {x: -178.716537, y: -35.273937, z: -29.870241}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 6585a474-d632-4668-482e-61ac23f733fe
+  Components:
+    []
+- !<SceneObject/b83e452e-9689-4f34-7ad2-f1017f20fb42>
+  PrefabRemaps:
+    []
+  Name: BN_Neck
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.080188, y: -0.000000, z: -0.000000}
+    Rotation: {x: -0.000563, y: 0.000000, z: -0.000201}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d53bb4fc-3ab2-4510-4b76-d6f958c05531
+  Components:
+    []
+- !<SceneObject/c5069b4b-7fee-40a2-51dc-26680ad7ce49>
+  PrefabRemaps:
+    []
+  Name: BN_middle_L_1
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.070625, y: -0.000000, z: 0.000000}
+    Rotation: {x: -6.368353, y: 16.549631, z: 9.194208}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 5420e963-598e-4e1d-6ca2-a07a1c802e79
+  Components:
+    []
+- !<RenderMeshVisual/d47bf880-1449-4167-4ff3-5d0b1f228d72>
+  PrefabRemaps:
+    []
+  Name: GHOST
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 150a76dd-cafc-4532-8f2e-5831b00f6833
+  Mesh: !<reference> 354466ce-ef3a-40b5-9b9f-6697274ebdcb
+  Skin: !<reference> 74118a0e-ad77-48b0-7c56-0aecc3a1c781
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/d53bb4fc-3ab2-4510-4b76-d6f958c05531>
+  PrefabRemaps:
+    []
+  Name: BN_Head
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.061593, y: 0.000000, z: 0.000000}
+    Rotation: {x: -0.000000, y: 0.000000, z: 0.000119}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 81e4b34e-10b4-4ad2-4d39-f1b9dd2b5366
+    - !<own> a5cd1713-1e8c-46e9-4aae-7af52c635708
+    - !<own> a62e6adb-bf29-407b-5335-6261ccc4755c
+    - !<own> fdb42b89-ffc2-496b-4015-08d637a81de5
+  Components:
+    []
+- !<SceneObject/d7fcdaf0-81cf-448d-55fa-c5629f592fad>
+  PrefabRemaps:
+    []
+  Name: OH
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> effbb3f5-e497-41b6-68f3-b0fa5a26d1ab
+  Components:
+    []
+- !<SceneObject/dba446c6-f446-412f-7ef3-fb3d6f5a8c5b>
+  PrefabRemaps:
+    []
+  Name: BN_Thumb_L_2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.049320, y: 0.000000, z: 0.000000}
+    Rotation: {x: 3.684003, y: -18.237307, z: 3.849542}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 5d34a203-cbb2-4332-482c-1b72e59213a7
+  Components:
+    []
+- !<SceneObject/deee732f-44fd-46fc-7fc7-23e02ef28e64>
+  PrefabRemaps:
+    []
+  Name: BN_fold_2F
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.121207, y: 0.000000, z: -0.000000}
+    Rotation: {x: -1.371719, y: -1.576578, z: 5.100466}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> fb98a41d-4ba6-4d74-76ae-fa793a89e7b4
+  Components:
+    []
+- !<SceneObject/df594490-20b8-4b58-7de3-9797780afe2b>
+  PrefabRemaps:
+    []
+  Name: BN_Thumb_R_1
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.070625, y: 0.000000, z: 0.000000}
+    Rotation: {x: 132.878036, y: -49.534370, z: 28.832125}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 741c2b90-abc3-40ed-7834-9101685fc0fe
+  Components:
+    []
+- !<SceneObject/e74357bf-e352-470c-67a1-0b083da949e2>
+  PrefabRemaps:
+    []
+  Name: BN_fold_3E
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.111591, y: 0.000000, z: -0.000000}
+    Rotation: {x: -1.529108, y: 2.965512, z: -21.917091}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/effbb3f5-e497-41b6-68f3-b0fa5a26d1ab>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> ffeb831c-34b2-4556-7d4b-ee8017bfdbf5
+  Components:
+    []
+- !<SceneObject/fb98a41d-4ba6-4d74-76ae-fa793a89e7b4>
+  PrefabRemaps:
+    []
+  Name: BN_fold_3F
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.111591, y: 0.000000, z: -0.000000}
+    Rotation: {x: 1.258379, y: 3.051471, z: 16.910938}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/fcf83ed4-8ba7-4d9e-6148-d2ff2d0e77be>
+  PrefabRemaps:
+    []
+  Name: BN_index_L_3
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.027167, y: -0.000000, z: 0.000000}
+    Rotation: {x: -1.155933, y: -3.154637, z: 13.650084}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/fdb42b89-ffc2-496b-4015-08d637a81de5>
+  PrefabRemaps:
+    []
+  Name: BN_pony1
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.230258, y: 0.000000, z: -0.090377}
+    Rotation: {x: -90.000076, y: 83.142502, z: -0.000043}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 43996e5c-8fcd-4e95-4803-a3ce7db8681b
+  Components:
+    []
+- !<SceneObject/ffeb831c-34b2-4556-7d4b-ee8017bfdbf5>
+  PrefabRemaps:
+    []
+  Name: Root Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 2976605a-9c75-4f05-5bb5-81409a2aaecb
+  Components:
+    - !<own> 74118a0e-ad77-48b0-7c56-0aecc3a1c781

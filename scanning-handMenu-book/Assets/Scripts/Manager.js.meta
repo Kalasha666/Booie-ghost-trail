@@ -1,0 +1,124 @@
+- !<AssetImportMetadata/a6a833fa-c51d-40e1-8d7b-ae8d672f98c5>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> a620a823-b480-4d2d-b6e9-3f6d61d0ff2b
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> a620a823-b480-4d2d-b6e9-3f6d61d0ff2b
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 8aaa97ac-2e34-4273-83f3-8b974793fda2
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/8aaa97ac-2e34-4273-83f3-8b974793fda2>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: e29a1fd0-d943-4e4d-be3f-54df4979de1b
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    anchorPopup: false
+    audioManager: false
+    backButton: false
+    backPlate: false
+    bookAnimationPlayer: false
+    bookBodyText: false
+    bookCloseButton: false
+    bookContent: false
+    bookNextButton: false
+    bookPrevButton: false
+    bookRoot: false
+    bookTitleText: false
+    boxMesh: false
+    boxTree: false
+    camera: false
+    ceilingImage: false
+    doneButton: false
+    floorImage: false
+    floorPointMaterial: false
+    gameObjects: false
+    groundMaterial: false
+    guideText: false
+    handMenu: false
+    handMenuAnchor: false
+    image: false
+    invalidMaterial: false
+    randomObjects: false
+    removeAllButton: false
+    removeLastButton: false
+    snow: false
+    star: false
+    story: false
+    surfaceMaterial: false
+    surfacesImage: false
+    titleText: false
+    treeParts: false
+    wallMaterial: false
+    wand: false
+    wandShapes: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - titleText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      guideText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      image: !<reference.Image> 00000000-0000-0000-0000-000000000000
+      floorImage: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      ceilingImage: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      surfacesImage: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      doneButton: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      removeLastButton: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      removeAllButton: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      backButton: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      backPlate: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      boxMesh: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
+      wallMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      surfaceMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      groundMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      invalidMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      floorPointMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      handMenu: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      handMenuAnchor: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      camera: !<reference.Camera> 00000000-0000-0000-0000-000000000000
+      bookRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      bookContent: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      bookAnimationPlayer: !<reference.AnimationPlayer> 00000000-0000-0000-0000-000000000000
+      bookTitleText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      bookBodyText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      bookPrevButton: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      bookNextButton: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      bookCloseButton: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      anchorPopup: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      gameObjects: !<reference.SceneObject[]>
+        []
+      boxTree: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      randomObjects: !<reference.SceneObject[]>
+        []
+      treeParts: !<reference.SceneObject[]>
+        []
+      wand: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      wandShapes: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      star: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      snow: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      story: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      audioManager: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
